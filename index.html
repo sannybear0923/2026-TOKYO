@@ -1,303 +1,955 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>2026 東京旅遊手冊</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFFCF6">
+<title>東京冬日小旅行 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=Varela+Round&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
 <style>
-/* Layout: autumn picture-book handbook. Sticky top tabs, full-width bands split by thick rules, outlined cards with hard shadows, floating skin pill. Day colour marks flight / Disney / hike / free days. */
-:root {
-  --bg:#FDE8CF; --band:#FFF6EA; --b1:#FDE8CF; --b2:#FFF6EA; --head:#FFFFFF; --card:#FFFFFF; --ink:#4A2B22; --muted:#7A5C50;
-  --accent:#B83A1E; --pill:#F5B45A; --pill-on:#4A2B22; --pill-on-fg:#FFFFFF;
-  --sky:#F9DDB8; --green:#BFC97E; --coral:#E4663F; --sun:#F4B860; --paper:#FFFFFF; --soft:#FFEFD6;
-  --k-air:#F5C97A; --k-disney:#AFC3F0; --k-hike:#F0A07A; --k-free:#E6DCCB;
-  --bw:3px; --r:22px; --sh:4px; --grid:transparent;
-  --font:"Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;
-  --disp:"Varela Round","Noto Sans TC",system-ui,sans-serif; --head-font:"Noto Sans TC",system-ui,sans-serif;
-  color-scheme:light;
+:root{
+  --paper:#FFFCF6; --ink:#3E3A39;
+  --coral:#F2A497; --yellow:#F6D27A; --water:#A8D3E6; --green:#B9DAA5;
+  --muted:#5F5856; --bw:3px; --r:24px;
+  --nav-h:56px;
 }
-:root[data-skin="storybook"] {
-  --bg:#FFF1D0; --band:#FFFBF0; --b1:#FFF1D0; --b2:#FFFBF0; --ink:#3D3838; --muted:#6E6660; --accent:#A63D2A; --pill:#F7D27C; --pill-on:#3D3838; --soft:#FFF4D9;
-  --sky:#A9D3E6; --green:#B9DBA4; --coral:#F2A598; --sun:#F7D47C;
-  --k-air:#F7D47C; --k-disney:#A9D3E6; --k-hike:#F2A598; --k-free:#E9E2D0;
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:"Huninn","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  font-size:16px; line-height:1.65;
+  padding-top:calc(var(--nav-h) + env(safe-area-inset-top));
 }
-:root[data-skin="journal"] {
-  --bg:#F4EFE4; --band:#F4EFE4; --b1:transparent; --b2:transparent; --head:#FBF8F0; --card:#FFFEF8; --ink:#2F3B52; --muted:#66708A;
-  --accent:#B4442A; --pill:#F5D9A6; --pill-on:#2F3B52; --soft:#F6EFD9;
-  --sky:#BCD3E8; --green:#C9DDB0; --coral:#EBB5A6; --sun:#F2D58E;
-  --k-air:#F2D58E; --k-disney:#BCD3E8; --k-hike:#EBB5A6; --k-free:#E2DCCB; --bw:2px; --r:6px; --sh:2px; --grid:#DDD6C4;
-}
-:root[data-skin="magazine"] {
-  --bg:#FFFFFF; --band:#F3F3F0; --b1:#FFFFFF; --b2:#F3F3F0; --head:#FFFFFF; --card:#FFFFFF; --ink:#111111; --muted:#5A5A5A;
-  --accent:#D6001C; --pill:#E8E8E4; --pill-on:#111111; --soft:#F3F3F0;
-  --sky:#E9E1D3; --green:#DCE8CF; --coral:#F4C9C3; --sun:#F6E3A1;
-  --k-air:#F6E3A1; --k-disney:#CFE3F2; --k-hike:#F4C9C3; --k-free:#E6E6E2; --bw:2px; --r:0px; --sh:0px;
-  --disp:"Noto Serif TC",serif; --head-font:"Noto Serif TC",serif;
-}
-* { box-sizing:border-box; }
-html { scroll-behavior:auto; }
-body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--font); font-size:15px; line-height:1.65; padding-block:0 100px;
-  background-image:linear-gradient(var(--grid) 1px,transparent 1px); background-size:100% 28px; }
-body::before { content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:30; background:var(--head); }
-a { color:var(--accent); }
-.col { max-width:560px; margin:0 auto; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); }
-.top { position:sticky; top:env(safe-area-inset-top,0px); z-index:20; background:var(--head); border-bottom:var(--bw) solid var(--ink); }
-.top .col { display:flex; align-items:center; gap:12px; height:52px; }
-.brand { font-weight:900; font-size:14px; flex:none; font-family:var(--head-font); }
-.tabs { display:flex; gap:2px; margin-left:auto; overflow-x:auto; scrollbar-width:none; min-width:0; }
-.tabs a { flex:none; text-decoration:none; color:var(--ink); font-weight:700; font-size:14px; padding:5px 12px; border-radius:999px; }
-:root[data-skin="magazine"] .tabs a, :root[data-skin="journal"] .tabs a { border-radius:var(--r); }
-.tabs a.on { background:var(--pill); }
-section.band { border-bottom:var(--bw) solid var(--ink); padding-block:28px 34px; scroll-margin-top:calc(env(safe-area-inset-top,0px) + 56px); }
-.b1 { background:var(--b1); } .b2 { background:var(--b2); }
-.card { background:var(--card); border:var(--bw) solid var(--ink); border-radius:var(--r); box-shadow:var(--sh) var(--sh) 0 var(--ink); min-width:0; }
-.hero-art { display:block; width:100%; height:auto; border:var(--bw) solid var(--ink); border-radius:var(--r); background:var(--paper); }
-.hero-art * { vector-effect:none; }
-.eyebrow { font-family:var(--disp); font-size:12px; font-weight:700; letter-spacing:.1em; color:var(--muted); margin-top:18px; }
-h1 { font-family:var(--head-font); font-size:clamp(30px,8vw,40px); line-height:1.2; margin:4px 0 6px; font-weight:900; text-wrap:balance; }
-.dates { color:var(--muted); font-size:14px; margin:0; }
-.stats { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; margin:18px 0 20px; text-align:center; }
-.stats b { display:block; font-family:var(--disp); font-size:30px; line-height:1.15; color:var(--accent); }
-.stats span { font-size:12px; color:var(--muted); }
-.now { padding:18px 20px; }
-.now .lab2 { font-size:13px; color:var(--muted); }
-.now .big { display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; }
-.now .big b { font-family:var(--disp); font-size:46px; line-height:1.1; color:var(--accent); }
-.now .big i { font-style:normal; color:var(--muted); font-size:14px; }
-.now p { margin:6px 0 0; }
-.pv { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:14px; font-size:12px; color:var(--muted); }
-.pv input { font:inherit; font-size:13px; color:var(--ink); background:var(--paper); border:2px solid var(--ink); border-radius:8px; padding:2px 6px; }
-.pv button, .copy { font:inherit; font-size:12px; font-weight:700; color:var(--ink); background:var(--paper); border:2px solid var(--ink); border-radius:999px; padding:2px 10px; cursor:pointer; }
-:root[data-skin="magazine"] .pv button, :root[data-skin="magazine"] .copy, :root[data-skin="journal"] .copy { border-radius:var(--r); }
-h2 { font-family:var(--head-font); font-size:22px; margin:0 0 14px; font-weight:900; }
-.grid { display:grid; gap:14px; }
-.info { padding:14px 16px; }
-.info h4 { margin:0 0 2px; font-size:16px; }
-.info p { margin:0; font-size:14px; color:var(--muted); }
-.info a { font-weight:700; font-size:14px; }
-table.bagt { width:100%; border-collapse:collapse; font-size:14px; margin-top:6px; }
-.bagt th, .bagt td { text-align:left; padding:5px 6px 5px 0; border-bottom:1px dashed var(--ink); }
-.bagt th { font-size:12px; color:var(--muted); font-weight:500; }
-.bagt tr:last-child td { border-bottom:0; }
-.scroll { overflow-x:auto; }
-.ck { display:flex; align-items:center; gap:10px; padding:12px 14px; cursor:pointer; }
-.ck input { width:20px; height:20px; accent-color:var(--accent); flex:none; }
-.ck input:checked + span { text-decoration:line-through; color:var(--muted); }
-h5 { font-size:13px; color:var(--muted); letter-spacing:.06em; margin:18px 0 8px; font-weight:700; }
-h5:first-of-type { margin-top:0; }
-.passes { display:grid; gap:16px; }
-.pass { padding:14px 16px; }
-.ptop { display:flex; gap:8px; align-items:baseline; flex-wrap:wrap; }
-.fn { font-family:var(--disp); font-weight:700; font-size:17px; } .al, .pd { font-size:12px; color:var(--muted); } .pd { margin-left:auto; }
-.route { display:flex; align-items:center; gap:10px; margin:10px 0; }
-.route > div:not(.arrow) { display:flex; flex-direction:column; line-height:1.25; }
-.route b { font-family:var(--disp); font-size:30px; } .route span { font-size:12px; color:var(--muted); } .route em { font-style:normal; font-weight:700; font-size:14px; }
-.route .r { text-align:right; }
-.arrow { flex:1; border-top:3px dashed var(--ink); position:relative; min-width:20px; }
-.arrow::after { content:""; position:absolute; right:-2px; top:-8px; border:6px solid transparent; border-left:9px solid var(--ink); }
-.bag { font-size:13px; color:var(--muted); border-top:2px dashed var(--ink); padding-top:8px; }
-.days { display:grid; gap:18px; }
-.daytabs { display:flex; gap:10px; overflow-x:auto; scrollbar-width:none; padding:8px 8px 18px; margin:-8px -8px 0; }
-.dtab { flex:0 0 auto; min-width:84px; font:inherit; color:var(--ink); background:var(--card); border:var(--bw) solid var(--ink); border-radius:calc(var(--r) * .75); padding:6px 12px; display:flex; flex-direction:column; align-items:center; line-height:1.35; cursor:pointer; box-shadow:2px 2px 0 var(--ink); }
-:root[data-skin="magazine"] .dtab { box-shadow:none; }
-.dtab b { font-family:var(--disp); font-size:16px; } .dtab span { font-size:12px; color:var(--muted); }
-.dtab.on { background:var(--pill); }
-.dtab.today { outline:3px dashed var(--accent); outline-offset:4px; }
-.day { padding:16px; scroll-margin-top:calc(env(safe-area-inset-top,0px) + 66px); }
-.day.is-today { outline:4px solid var(--accent); outline-offset:3px; }
-.day > header { display:flex; gap:14px; align-items:center; padding-bottom:12px; border-bottom:2px dashed var(--ink); }
-.dt { flex:none; background:var(--c); border:var(--bw) solid var(--ink); border-radius:calc(var(--r) * .6); padding:4px 10px; text-align:center; line-height:1.2; }
-.k-air { --c:var(--k-air); } .k-disney { --c:var(--k-disney); } .k-hike { --c:var(--k-hike); } .k-free { --c:var(--k-free); }
-.dt b { display:block; font-family:var(--disp); font-size:20px; } .dt span { font-size:12px; font-weight:700; }
-.dh { min-width:0; } .city { font-size:12px; font-weight:700; color:var(--muted); letter-spacing:.06em; }
-.today-badge { font-style:normal; margin-left:8px; background:var(--accent); color:var(--paper); border-radius:999px; padding:0 8px; font-size:11px; }
-h3 { margin:0; font-size:18px; line-height:1.35; text-wrap:balance; font-family:var(--head-font); }
-.tl { list-style:none; margin:0; padding:6px 0 0; }
-.it { display:grid; grid-template-columns:58px minmax(0,1fr); gap:10px; padding:9px 0; border-bottom:2px dotted color-mix(in srgb, var(--ink) 35%, transparent); }
-.it:last-child { border-bottom:0; }
-.lab { font-family:var(--disp); font-size:14px; font-weight:700; color:var(--accent); padding-top:1px; }
-.lab.dot { position:relative; } .lab.dot::before { content:""; position:absolute; left:6px; top:11px; width:8px; height:8px; border-radius:50%; background:var(--ink); }
-.ib { display:flex; flex-direction:column; min-width:0; overflow-wrap:anywhere; }
-.t { font-weight:700; } .note { font-size:13px; color:var(--muted); }
-.tag { display:inline-block; font-size:11px; font-weight:700; padding:0 7px; margin-right:6px; border:2px solid var(--ink); border-radius:999px; background:var(--paper); line-height:1.5; vertical-align:1px; }
-:root[data-skin="magazine"] .tag, :root[data-skin="journal"] .tag { border-radius:var(--r); }
-.flight { background:var(--sun); border:2px solid var(--ink); border-radius:calc(var(--r) * .5); margin:6px 0; padding:9px 10px; }
-.flight .lab, .warn .lab { color:var(--ink); }
-.warn { background:var(--soft); border:2px dashed var(--ink); border-radius:calc(var(--r) * .5); margin:6px 0; padding:9px 10px; }
-.map, .ext { font-size:12px; font-weight:700; margin-left:6px; white-space:nowrap; }
-.ext { display:inline-block; margin:8px 0 0; }
-.hotel { display:flex; gap:10px; margin-top:12px; padding:12px; border:2px solid var(--ink); border-radius:calc(var(--r) * .6); background:var(--c); }
-.hotel .tag { align-self:flex-start; margin-top:2px; }
-.hbody { display:flex; flex-direction:column; min-width:0; } .addr { font-size:13px; overflow-wrap:anywhere; }
-.hact { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; align-items:center; font-size:13px; } .tel { font-size:13px; }
-.hotels { display:grid; gap:16px; }
-.hcard { padding:16px; }
-.pillbar { position:fixed; z-index:25; left:50%; transform:translateX(-50%); bottom:calc(12px + env(safe-area-inset-bottom,0px)); max-width:calc(100% - 24px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px));
-  display:flex; gap:2px; padding:5px; background:var(--head); border:var(--bw) solid var(--ink); border-radius:999px; box-shadow:var(--sh) var(--sh) 0 var(--ink); overflow-x:auto; scrollbar-width:none; }
-:root[data-skin="magazine"] .pillbar, :root[data-skin="journal"] .pillbar { border-radius:var(--r); }
-.sk { flex:none; font:inherit; font-size:13px; font-weight:700; color:var(--ink); background:transparent; border:0; border-radius:999px; padding:6px 12px; cursor:pointer; display:flex; gap:6px; align-items:center; }
-:root[data-skin="magazine"] .sk, :root[data-skin="journal"] .sk { border-radius:var(--r); }
-.sk.on { background:var(--pill-on); color:var(--pill-on-fg); }
-.foot { font-size:12px; color:var(--muted); margin:20px 0 0; }
-a:focus-visible, button:focus-visible, input:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
-@media (max-width:380px) { .brand { display:none; } .stats b { font-size:26px; } }
-@media (prefers-reduced-motion: no-preference) { html { scroll-behavior:smooth; } }
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 40px}
+section{padding-top:30px;scroll-margin-top:calc(var(--nav-h) + env(safe-area-inset-top) + 4px)}
+#top{padding-top:18px}
 
+/* ---------- 固定選單 ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:var(--paper);
+  border-bottom:var(--bw) solid var(--ink);padding-top:env(safe-area-inset-top)}
+.nav-in{max-width:560px;margin:0 auto;height:var(--nav-h);display:flex;align-items:center;gap:6px;padding:0 10px}
+.brand{flex:none;width:38px;height:38px;border:var(--bw) solid var(--ink);border-radius:50%;background:var(--yellow);display:grid;place-items:center;text-decoration:none}
+.brand svg{width:22px;height:22px}
+.links{flex:1;min-width:0;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:4px 2px;-webkit-overflow-scrolling:touch}
+.links::-webkit-scrollbar{display:none}
+.links a{flex:none;text-decoration:none;font-size:14px;line-height:1;padding:8px 12px;border:var(--bw) solid transparent;border-radius:999px;white-space:nowrap;transition:transform .15s}
+.links a.on{background:var(--coral);border-color:var(--ink)}
+.links a:active{transform:scale(.92)}
+
+/* ---------- 共用 ---------- */
+h1,h2,h3,p{margin:0}
+h2{position:relative;display:inline-block;z-index:0;font-size:24px;line-height:1.3;margin-bottom:14px;font-weight:400;letter-spacing:.04em}
+h2::after{content:"";position:absolute;left:-6px;right:-6px;bottom:2px;height:13px;background:var(--c,var(--yellow));border-radius:7px;z-index:-1}
+.card{background:var(--paper);border:var(--bw) solid var(--ink);border-radius:var(--r);padding:16px;box-shadow:0 5px 0 var(--ink)}
+.tag{display:inline-block;font-size:12px;line-height:1.5;padding:0 9px;border:2.5px solid var(--ink);border-radius:999px;background:var(--c,var(--paper));white-space:nowrap}
+.c{--c:var(--coral)} .y{--c:var(--yellow)} .w{--c:var(--water)} .g{--c:var(--green)} .p{--c:var(--paper)}
+.btn{font:inherit;font-size:14px;line-height:1.2;display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:var(--ink);
+  border:var(--bw) solid var(--ink);background:var(--c,var(--paper));border-radius:999px;padding:8px 16px;cursor:pointer;
+  box-shadow:0 3px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.btn:active{transform:translateY(3px);box-shadow:0 0 0 var(--ink)}
+.btn svg{width:16px;height:16px;fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- 首頁 ---------- */
+.hero{padding:0;overflow:hidden}
+.hero-svg{display:block;width:100%;height:auto;border-bottom:var(--bw) solid var(--ink)}
+.hero-body{padding:16px 16px 18px;text-align:center}
+.pill{display:inline-block;border:var(--bw) solid var(--ink);background:var(--yellow);border-radius:999px;padding:0 14px;font-size:13px;line-height:1.7}
+.hero h1{font-size:clamp(30px,9vw,40px);line-height:1.25;margin:10px 0 4px;font-weight:400;letter-spacing:.06em}
+.hero .sub{font-size:14px;color:var(--muted)}
+.cd-wrap{margin-top:16px;border:var(--bw) solid var(--ink);border-radius:20px;padding:12px 10px 12px;background:var(--paper)}
+.cd-label{font-size:14px;margin-bottom:10px}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.cd div{border:var(--bw) solid var(--ink);border-radius:16px;padding:6px 0 4px;background:var(--c)}
+.cd b{display:block;font-size:28px;line-height:1.15;font-weight:400;font-variant-numeric:tabular-nums}
+.cd span{font-size:12px}
+.cd-msg{display:none;font-size:20px;padding:6px 0}
+.cd-wrap.msg .cd{display:none}
+.cd-wrap.msg .cd-msg{display:block}
+.cd-foot{margin-top:10px;font-size:13px;color:var(--muted)}
+
+/* ---------- 插畫動畫 ---------- */
+svg .svg-box{transform-box:fill-box;transform-origin:center}
+.a-cloud1{animation:drift 16s ease-in-out infinite alternate}
+.a-cloud2{animation:drift 21s ease-in-out -6s infinite alternate-reverse}
+.a-sun{animation:breathe 4s ease-in-out infinite}
+.a-plane{animation:fly 26s linear infinite}
+.a-bob{animation:bob 3.2s ease-in-out infinite}
+.a-train{animation:train 17s linear infinite}
+.a-beacon{animation:blink 1.6s steps(1) infinite}
+.a-leaf{animation:fall 9s linear infinite}
+.a-leaf.l2{animation-duration:12s;animation-delay:-4s}
+.a-leaf.l3{animation-duration:10s;animation-delay:-7s}
+.a-leaf.l4{animation-duration:13s;animation-delay:-2s}
+.a-twinkle{animation:twinkle 2.4s ease-in-out infinite}
+.a-twinkle.t2{animation-delay:-.8s}.a-twinkle.t3{animation-delay:-1.6s}
+.a-cable{animation:cable 7s ease-in-out infinite alternate}
+.a-burst{animation:burst 2.6s ease-in-out infinite}
+.a-burst.b2{animation-delay:-.9s}.a-burst.b3{animation-delay:-1.7s}
+.a-win{animation:blink2 3.4s steps(1) infinite}
+.a-win.w2{animation-delay:-1.1s}.a-win.w3{animation-delay:-2.2s}
+.a-dash{animation:dash 1.6s linear infinite}
+.a-wave{animation:wave 2.8s ease-in-out infinite}
+@keyframes drift{from{transform:translateX(-14px)}to{transform:translateX(22px)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+@keyframes fly{from{transform:translateX(-140px)}to{transform:translateX(320px)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+@keyframes train{from{transform:translateX(-170px)}to{transform:translateX(330px)}}
+@keyframes blink{0%{opacity:1}50%{opacity:.15}}
+@keyframes blink2{0%{opacity:1}50%{opacity:.35}}
+@keyframes fall{0%{transform:translate(0,-30px) rotate(0);opacity:0}10%{opacity:1}85%{opacity:1}100%{transform:translate(36px,230px) rotate(260deg);opacity:0}}
+@keyframes twinkle{0%,100%{transform:scale(.6);opacity:.5}50%{transform:scale(1.15);opacity:1}}
+@keyframes cable{from{transform:translate(0,0)}to{transform:translate(82px,-58px)}}
+@keyframes burst{0%,100%{transform:scale(.8)}50%{transform:scale(1.12)}}
+@keyframes dash{to{stroke-dashoffset:-18}}
+@keyframes wave{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+
+/* ---------- 航班 ---------- */
+.tickets{display:grid;gap:18px}
+.ticket{padding:0;overflow:hidden}
+.tk-top{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:9px 16px;background:var(--c);border-bottom:var(--bw) solid var(--ink);font-size:14px}
+.tk-dir{border:2.5px solid var(--ink);border-radius:999px;background:var(--paper);padding:0 10px;font-size:13px}
+.tk-al{margin-left:auto}
+.tk-main{display:grid;grid-template-columns:1fr minmax(64px,.9fr) 1fr;align-items:center;gap:6px;padding:16px 16px 12px}
+.tk-st b{display:block;font-weight:400;font-size:30px;line-height:1.1;letter-spacing:.06em}
+.tk-st span{display:block;font-size:13px;color:var(--muted)}
+.tk-st time{display:inline-block;margin-top:4px;font-size:18px;border:var(--bw) solid var(--ink);border-radius:12px;padding:0 10px;background:var(--paper)}
+.tk-st.r{text-align:right}
+.tk-mid svg{display:block;width:100%;height:auto}
+.tk-perf{border-top:var(--bw) dashed var(--ink);margin:0 14px}
+.tk-info{list-style:none;margin:0;padding:12px 16px 14px;display:flex;flex-wrap:wrap;gap:8px}
+.tk-info .tag{font-size:13px;padding:1px 11px}
+
+/* ---------- 每日行程 ---------- */
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:2px 0 16px}
+.tab{font:inherit;color:var(--ink);cursor:pointer;min-width:0;text-align:center;padding:6px 0 5px;line-height:1.25;
+  border:var(--bw) solid var(--ink);border-radius:18px;background:var(--paper);box-shadow:0 3px 0 var(--ink);
+  transition:background .15s,transform .15s,box-shadow .15s}
+.tab small{display:block;font-size:11px}
+.tab b{display:block;font-size:16px;font-weight:400}
+.tab[aria-selected="true"]{background:var(--c);transform:translateY(-3px);box-shadow:0 6px 0 var(--ink)}
+.tab.boing{animation:boing .55s cubic-bezier(.28,.84,.42,1)}
+.tab:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+@keyframes boing{0%{transform:scale(1)}25%{transform:scale(.86,1.16) translateY(-6px)}50%{transform:scale(1.12,.9) translateY(0)}72%{transform:scale(.97,1.04) translateY(-4px)}100%{transform:scale(1) translateY(-3px)}}
+.panel[hidden]{display:none}
+.panel.pop{animation:pop .55s cubic-bezier(.34,1.56,.64,1)}
+@keyframes pop{0%{opacity:0;transform:translateY(22px) scale(.93)}100%{opacity:1;transform:none}}
+.dayhd{background:var(--c);border:var(--bw) solid var(--ink);border-radius:var(--r);padding:12px;box-shadow:0 5px 0 var(--ink)}
+.ill{border:var(--bw) solid var(--ink);border-radius:16px;overflow:hidden;background:var(--paper)}
+.ill svg{display:block;width:100%;height:auto}
+.dh-t{padding:12px 4px 2px}
+.dnum{display:inline-block;font-size:13px;border:2.5px solid var(--ink);border-radius:999px;background:var(--paper);padding:0 12px}
+.dh-t h3{font-size:22px;font-weight:400;line-height:1.35;margin-top:6px;letter-spacing:.03em}
+.dh-t p{font-size:14px;margin-top:2px}
+.tl{list-style:none;margin:20px 0 0;padding:0}
+.tli{position:relative;padding:0 0 14px 72px}
+.tli::before{content:"";position:absolute;left:60px;top:0;bottom:0;border-left:3px dashed var(--ink)}
+.tli:first-child::before{top:19px}
+.tli:last-child::before{bottom:auto;height:19px}
+.tli:only-child::before{display:none}
+.tm{position:absolute;left:0;top:9px;width:51px;text-align:right;font-size:13px;line-height:1.4}
+.dot{position:absolute;left:52px;top:10px;width:19px;height:19px;border:var(--bw) solid var(--ink);border-radius:50%;background:var(--c,var(--paper));z-index:1}
+.it{position:relative;border:var(--bw) solid var(--ink);border-radius:18px;padding:10px 14px 11px;background:var(--paper)}
+.it.must{background:var(--yellow);margin-top:6px}
+.it.free{border-style:dashed;color:var(--muted)}
+.it-t{font-size:16.5px;line-height:1.45}
+.it .tag{margin:5px 6px 0 0}
+.it-n{font-size:13.5px;line-height:1.55;margin-top:6px;color:var(--muted)}
+.it.must .it-n{color:var(--ink)}
+.it-n a{text-underline-offset:3px}
+.must-b{position:absolute;top:-13px;right:12px;background:var(--coral);border:var(--bw) solid var(--ink);border-radius:999px;font-size:12.5px;line-height:1.35;padding:0 11px;transform:rotate(3deg);transform-origin:center;animation:wiggle 2.8s ease-in-out infinite}
+@keyframes wiggle{0%,100%{transform:rotate(3deg)}50%{transform:rotate(-3deg) scale(1.05)}}
+.pager{display:flex;justify-content:space-between;gap:10px;margin-top:6px}
+.pager .btn[disabled]{opacity:.35;pointer-events:none}
+
+/* ---------- 清單 ---------- */
+.prog{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.pc{font-size:14px;white-space:nowrap;min-width:3.4em}
+.bar{flex:1;height:18px;border:var(--bw) solid var(--ink);border-radius:999px;overflow:hidden;background:var(--paper)}
+.bar i{display:block;height:100%;width:0;background:var(--coral);border-radius:999px;transition:width .45s cubic-bezier(.34,1.56,.64,1)}
+.reset{font:inherit;font-size:12px;cursor:pointer;color:var(--ink);background:var(--paper);border:2.5px solid var(--ink);border-radius:999px;padding:0 10px;line-height:1.7}
+.reset:active{transform:scale(.94)}
+.cl{display:grid;gap:8px}
+.ck{display:flex;gap:12px;align-items:flex-start;position:relative;border:var(--bw) solid var(--ink);border-radius:16px;padding:9px 12px;background:var(--paper);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ck input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.box{flex:none;width:26px;height:26px;margin-top:1px;border:var(--bw) solid var(--ink);border-radius:9px;background:var(--paper);display:grid;place-items:center}
+.box svg{width:17px;height:17px;fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:24;stroke-dashoffset:24;transition:stroke-dashoffset .25s ease .05s}
+.ck input:checked + .box{background:var(--green);animation:bump .4s cubic-bezier(.34,1.56,.64,1)}
+.ck input:checked + .box svg{stroke-dashoffset:0}
+.ck input:checked ~ .tx{color:var(--muted);text-decoration:line-through;text-decoration-thickness:2px}
+.ck input:focus-visible + .box{outline:3px solid var(--ink);outline-offset:3px}
+@keyframes bump{0%{transform:scale(.7)}60%{transform:scale(1.2)}100%{transform:scale(1)}}
+.tx{line-height:1.5;padding-top:1px}
+.sub{display:inline-block;margin-left:6px;font-size:11.5px;line-height:1.5;border:2px solid var(--ink);border-radius:999px;padding:0 8px;background:var(--yellow);color:var(--ink);vertical-align:1px}
+.gh{display:inline-block;margin:16px 0 8px;font-size:14px;line-height:1.7;border:var(--bw) solid var(--ink);border-radius:999px;padding:0 14px;background:var(--c)}
+.gh:first-of-type{margin-top:0}
+.hint{font-size:13px;color:var(--muted);margin-top:12px}
+
+/* ---------- 住宿 ---------- */
+.hotel{padding:0;overflow:hidden}
+.hotel .hsvg{display:block;width:100%;height:auto;border-bottom:var(--bw) solid var(--ink)}
+.hbody{padding:16px}
+.hbody h3{font-size:20px;font-weight:400;line-height:1.4}
+.hrows{display:grid;gap:10px;margin:14px 0}
+.hr{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;line-height:1.55}
+.hr .tag{flex:none;margin-top:2px}
+.hr a{text-underline-offset:3px}
+.stay{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;text-align:center;margin:14px 0 4px}
+.stay div{border:var(--bw) solid var(--ink);border-radius:16px;padding:6px 4px;background:var(--c)}
+.stay small{display:block;font-size:12px}
+.stay b{font-weight:400;font-size:16px}
+.stay .n{border:none;padding:0;background:none;font-size:13px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,30px);opacity:0;pointer-events:none;
+  background:var(--green);border:var(--bw) solid var(--ink);border-radius:999px;padding:6px 18px;font-size:14px;z-index:200;transition:transform .35s cubic-bezier(.34,1.56,.64,1),opacity .2s}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* ---------- 頁尾 ---------- */
+footer{max-width:560px;margin:0 auto;padding:6px 16px calc(36px + env(safe-area-inset-bottom));text-align:center}
+footer svg{display:block;width:120px;height:auto;margin:0 auto 6px}
+footer p{font-size:14px}
+footer small{display:block;margin-top:6px;font-size:12px;color:var(--muted)}
+
+/* ---------- 進場 ---------- */
+html.js .rv{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .6s cubic-bezier(.34,1.4,.64,1)}
+html.js .rv.in{opacity:1;transform:none}
+
+@media (max-width:360px){
+  .tk-st b{font-size:25px}
+  .cd b{font-size:24px}
+}
+
+/* ---------- 減少動態效果 ---------- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .rv{opacity:1;transform:none}
+  .a-leaf{display:none}
+  .tab[aria-selected="true"]{transform:translateY(-3px)}
+}
 </style>
+</head>
+<body>
 
-<header class="top"><div class="col"><span class="brand">東京 5 日</span><nav class="tabs" id="tabs" aria-label="章節"><a href="#home" class="on">首頁</a><a href="#ready">準備</a><a href="#flights">航班</a><a href="#days">行程</a><a href="#todo">清單</a><a href="#hotels">住宿</a></nav></div></header>
+<!-- 共用 SVG 元件 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="cs"><circle cx="14" cy="22" r="11"/><circle cx="31" cy="14" r="14"/><circle cx="48" cy="22" r="11"/><rect x="14" y="22" width="34" height="11"/></g>
+    <g id="plane" stroke="#3E3A39" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M-22 -3 L-31 -17 L-20 -17 L-9 -3Z" fill="#F2A497"/>
+      <ellipse cx="0" cy="0" rx="25" ry="8.5" fill="#FFFCF6"/>
+      <path d="M-5 3 L9 3 L-4 18 L-13 18Z" fill="#F6D27A"/>
+      <circle cx="-8" cy="-1" r="2" fill="#A8D3E6" stroke="none"/><circle cx="-1" cy="-1" r="2" fill="#A8D3E6" stroke="none"/><circle cx="6" cy="-1" r="2" fill="#A8D3E6" stroke="none"/>
+      <circle cx="16" cy="-1.5" r="2.4" fill="#F2A497" stroke="none"/>
+    </g>
+    <g id="train" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round">
+      <rect x="0" y="0" width="96" height="26" rx="12" fill="#FFFCF6"/>
+      <rect x="14" y="5" width="11" height="9" rx="2.5" fill="#A8D3E6" stroke-width="2.2"/>
+      <rect x="31" y="5" width="11" height="9" rx="2.5" fill="#A8D3E6" stroke-width="2.2"/>
+      <rect x="48" y="5" width="11" height="9" rx="2.5" fill="#A8D3E6" stroke-width="2.2"/>
+      <rect x="65" y="5" width="16" height="9" rx="4" fill="#A8D3E6" stroke-width="2.2"/>
+      <rect x="4" y="17" width="88" height="4" rx="2" fill="#F2A497" stroke="none"/>
+      <circle cx="20" cy="27" r="4.5" fill="#3E3A39"/><circle cx="76" cy="27" r="4.5" fill="#3E3A39"/>
+    </g>
+    <path id="leaf" d="M0 0 L-8 -11 Q0 -17 8 -11 Z" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.2" stroke-linejoin="round"/>
+    <path id="spark" d="M0 -8 Q1 -1 8 0 Q1 1 0 8 Q-1 1 -8 0 Q-1 -1 0 -8Z" fill="#FFFCF6"/>
+    <g id="burst" stroke-linecap="round" fill="none">
+      <path d="M9 0H24M-9 0H-24M0 9V24M0 -9V-24M6.4 6.4L17 17M-6.4 6.4L-17 17M6.4 -6.4L17 -17M-6.4 -6.4L-17 -17"/>
+    </g>
+  </defs>
+</svg>
 
-<section class="band b1" id="home"><div class="col">
-<svg class="hero-art" viewBox="0 0 528 290" role="img" aria-label="紅葉的山、纜車與楓葉的插圖">
-<g stroke="var(--ink)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-<rect x="0" y="0" width="528" height="290" fill="var(--paper)" stroke="none"/>
-<circle cx="430" cy="62" r="30" fill="var(--sun)"/>
-<path d="M60 76a14 14 0 0 1 8-26a20 20 0 0 1 36-6a16 16 0 0 1 26 12a12 12 0 0 1-2 20z" fill="var(--paper)"/>
-<path d="M-4 205L80 140L160 178L262 96L352 168L440 124L532 182V240H-4Z" fill="var(--sky)"/>
-<path d="M-4 236C80 196 200 204 300 228C380 202 470 198 532 222V294H-4Z" fill="var(--green)"/>
-<path d="M90 264L350 172" fill="none"/>
-<g transform="translate(250 206) rotate(-19.5)"><rect x="-24" y="-12" width="48" height="26" rx="6" fill="var(--coral)"/><rect x="-16" y="-5" width="11" height="10" fill="var(--paper)" stroke-width="2"/><rect x="5" y="-5" width="11" height="10" fill="var(--paper)" stroke-width="2"/></g>
-<rect x="407" y="232" width="6" height="24" fill="var(--ink)"/><circle cx="410" cy="228" r="26" fill="var(--coral)"/><circle cx="402" cy="224" r="16" fill="var(--sun)"/><rect x="463" y="240" width="6" height="19.200000000000003" fill="var(--ink)"/><circle cx="466" cy="236" r="20.8" fill="var(--coral)"/><circle cx="459.6" cy="232" r="12.8" fill="var(--sun)"/><rect x="101" y="246" width="6" height="21.6" fill="var(--ink)"/><circle cx="104" cy="242" r="23.400000000000002" fill="var(--coral)"/><circle cx="96.8" cy="238" r="14.4" fill="var(--sun)"/>
-<path transform="translate(120 70) rotate(20) scale(1.2)" fill="var(--coral)" d="M0 -16L4 -8L12 -11L9 -2L16 0L7 6L9 14L0 9L-9 14L-7 6L-16 0L-9 -2L-12 -11L-4 -8Z"/><path transform="translate(236 46) rotate(-15) scale(1)" fill="var(--sun)" d="M0 -16L4 -8L12 -11L9 -2L16 0L7 6L9 14L0 9L-9 14L-7 6L-16 0L-9 -2L-12 -11L-4 -8Z"/><path transform="translate(338 104) rotate(35) scale(1.1)" fill="var(--coral)" d="M0 -16L4 -8L12 -11L9 -2L16 0L7 6L9 14L0 9L-9 14L-7 6L-16 0L-9 -2L-12 -11L-4 -8Z"/>
-</g></svg>
-<div class="eyebrow">TOKYO • AUTUMN 2026</div>
-<h1>2026 東京旅遊手冊</h1>
-<p class="dates">2026 / 12 / 03（四）– 12 / 07（一）・5 天 4 夜</p>
-<div class="stats"><div><b>5</b><span>天</span></div><div><b>4</b><span>晚住宿</span></div><div><b>2</b><span>段航班</span></div><div><b>2</b><span>人同行</span></div></div>
-<div class="now card" id="now"><div class="lab2" id="nowLab">旅程</div><div class="big"><b id="nowBig">12/3</b><i id="nowSmall"></i></div><p id="nowTxt">12/3 從桃園出發，12/7 返抵桃園。</p>
-<div class="pv"><label for="pv">預覽某一天</label><input type="date" id="pv" min="2026-11-20" max="2026-12-10" value=""><button type="button" id="pvx">回到今天</button></div></div>
-</div></section>
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="回到首頁">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#3E3A39" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v-3M7.5 22L10.5 8h3L16.5 22M9 17h6M10 12.5h4"/><circle cx="12" cy="2.5" r="1.2" fill="#F2A497"/></svg>
+    </a>
+    <nav class="links" id="navlinks" aria-label="頁面選單">
+      <a href="#top" data-s="top">首頁</a>
+      <a href="#flight" data-s="flight">航班</a>
+      <a href="#days" data-s="days">行程</a>
+      <a href="#todo" data-s="todo">待辦</a>
+      <a href="#hotel" data-s="hotel">住宿</a>
+      <a href="#pre" data-s="pre">出發前</a>
+      <a href="#pack" data-s="pack">行李</a>
+    </nav>
+  </div>
+</header>
 
-<section class="band b2" id="ready"><div class="col">
-<h2>🧳 出發前準備</h2>
-<div class="grid">
-<div class="info card"><h4>入境 QR</h4><p>12/3 抵達成田前先填好。</p></div>
-<div class="info card"><h4>退稅</h4><p>12/7 要退稅，提早到機場。</p></div>
-<div class="info card"><h4>交通</h4><p>12/3 成田 → 市區：京成 Skyliner 到日暮里站，轉 JR 山手線到秋葉原站。</p></div>
-<div class="info card"><h4>京王高尾山套票</h4><p>12/4 使用。新宿往返高尾山口車票，加高尾登山電鐵（纜車或吊椅）來回票。</p></div>
-<div class="info card"><h4>行李</h4><div class="scroll"><table class="bagt"><tr><th>航班</th><th>托運</th></tr><tr><td>星宇 JX802（去程）</td><td>23 公斤</td></tr><tr><td>星宇 JX805（回程）</td><td>23 公斤</td></tr></table></div></div>
-<div class="info card"><h4>高尾山楓葉</h4><p>weathernews（11/13 資料）：約 6 成已變色，預測 11/17 前後進入見頃，12/4 前後開始落葉。12/4 接近尾聲，出發前再確認。</p><a href="https://weathernews.jp/koyo/spot/24401/" target="_blank" rel="noopener">weathernews 高尾山紅葉</a></div>
-<div class="info card"><h4>迪士尼 12/5</h4><p>東京迪士尼樂園 9:00–21:00。營業時間可能變更。入園前先綁定 QR code。</p><a href="https://www.tokyodisneyresort.jp/tc/tdl/monthly/calendar/202612/" target="_blank" rel="noopener">官方營業日曆</a></div>
-</div></div></section>
+<main class="wrap">
 
-<section class="band b1" id="flights"><div class="col">
-<h2>✈️ 航班</h2>
-<div class="passes"><div class="pass card"><div class="ptop"><span class="fn">JX802</span><span class="al">星宇航空</span><span class="pd">12/3 週四</span></div>
-<div class="route"><div><b>TPE</b><span>T1</span><em>10:10</em></div><div class="arrow" aria-hidden="true"></div><div class="r"><b>NRT</b><span>T2</span><em>14:20</em></div></div>
-<div class="bag">托運 23 公斤・要填入境 QR</div></div><div class="pass card"><div class="ptop"><span class="fn">JX805</span><span class="al">星宇航空</span><span class="pd">12/7 週一</span></div>
-<div class="route"><div><b>NRT</b><span>T2</span><em>20:10</em></div><div class="arrow" aria-hidden="true"></div><div class="r"><b>TPE</b><span>T1</span><em>23:20</em></div></div>
-<div class="bag">托運 23 公斤・提早到機場退稅</div></div></div>
-</div></section>
+  <!-- 首頁 -->
+  <section id="top">
+    <div class="card hero rv">
+      <svg class="hero-svg" viewBox="0 0 360 280" role="img" aria-label="插畫：紅富士、東京鐵塔、天空中的飛機與行駛中的電車">
+        <rect width="360" height="280" fill="#A8D3E6"/>
+        <g class="a-sun svg-box"><circle cx="304" cy="52" r="25" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/></g>
+        <use href="#spark" x="40" y="86" class="a-twinkle svg-box"/>
+        <use href="#spark" x="196" y="40" class="a-twinkle t2 svg-box"/>
+        <use href="#spark" x="332" y="110" class="a-twinkle t3 svg-box"/>
+        <g class="a-cloud1">
+          <use href="#cs" x="18" y="30" fill="#FFFCF6" stroke="#3E3A39" stroke-width="6" stroke-linejoin="round"/>
+          <use href="#cs" x="18" y="30" fill="#FFFCF6"/>
+        </g>
+        <g class="a-cloud2">
+          <use href="#cs" x="236" y="104" fill="#FFFCF6" stroke="#3E3A39" stroke-width="6" stroke-linejoin="round"/>
+          <use href="#cs" x="236" y="104" fill="#FFFCF6"/>
+        </g>
+        <!-- 紅富士 -->
+        <path d="M14 238 L98 112 Q112 92 126 112 L210 238 Z" fill="#F2A497" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M84.2 134 L98 112 Q112 92 126 112 L139.8 134 L130 130 L122 142 L112 130 L103 143 L94 130 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
+        <!-- 東京鐵塔 -->
+        <g stroke="#3E3A39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M246 236 L265 158 L281 158 L300 236 Z" fill="#F6D27A"/>
+          <path d="M252 214 H294 M258 192 H288 M252 214 L288 192 M294 214 L258 192" fill="none" stroke-width="2.3"/>
+          <rect x="259" y="150" width="28" height="9" rx="3" fill="#F2A497"/>
+          <path d="M265 150 L270 106 H276 L281 150 Z" fill="#F6D27A"/>
+          <rect x="265" y="118" width="16" height="7" rx="2.5" fill="#F2A497"/>
+          <path d="M273 106 V76" fill="none"/>
+        </g>
+        <circle class="a-beacon" cx="273" cy="73" r="4" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
+        <!-- 銀杏與楓樹 -->
+        <rect x="327" y="222" width="6" height="16" fill="#3E3A39"/>
+        <circle cx="330" cy="208" r="18" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/>
+        <rect x="27" y="218" width="6" height="16" fill="#3E3A39"/>
+        <circle cx="30" cy="206" r="14" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/>
+        <!-- 丘陵 -->
+        <path d="M-4 234 Q50 214 112 230 T232 232 T364 224 L364 284 L-4 284 Z" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M-4 266 H364" stroke="#3E3A39" stroke-width="3"/>
+        <path d="M-4 271 H364" stroke="#3E3A39" stroke-width="5" stroke-dasharray="3 10"/>
+        <!-- 電車 -->
+        <g class="a-train"><use href="#train" transform="translate(60 239)"/></g>
+        <!-- 飛機 -->
+        <g class="a-plane"><g class="a-bob svg-box"><use href="#plane" transform="translate(70 66) scale(1.25)"/></g></g>
+        <!-- 落葉 -->
+        <g class="a-leaf svg-box"><use href="#leaf" x="70" y="30"/></g>
+        <g class="a-leaf l2 svg-box"><use href="#leaf" x="150" y="20"/></g>
+        <g class="a-leaf l3 svg-box"><use href="#leaf" x="232" y="26"/></g>
+        <g class="a-leaf l4 svg-box"><use href="#leaf" x="318" y="14"/></g>
+      </svg>
+      <div class="hero-body">
+        <span class="pill">2026 冬 ・ 4 晚 5 天</span>
+        <h1>東京冬日小旅行</h1>
+        <p class="sub">2026.12.03（四）– 12.07（一）</p>
+        <div class="cd-wrap" id="cdwrap" aria-live="polite">
+          <p class="cd-label" id="cdlabel">距離出發還有</p>
+          <div class="cd">
+            <div class="c"><b id="cdD">--</b><span>天</span></div>
+            <div class="y"><b id="cdH">--</b><span>時</span></div>
+            <div class="w"><b id="cdM">--</b><span>分</span></div>
+            <div class="g"><b id="cdS">--</b><span>秒</span></div>
+          </div>
+          <p class="cd-msg" id="cdmsg"></p>
+          <p class="cd-foot">12/3 10:10 桃園 T1 起飛 ✈ 東京成田 T2</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="band b2" id="days"><div class="col">
-<h2>🗺️ 每日行程</h2>
-<div class="daytabs" id="daytabs" role="tablist" aria-label="選擇日期"><button type="button" class="dtab on" data-i="0" role="tab"><b>Day 1</b><span>抵達</span></button><button type="button" class="dtab" data-i="1" role="tab"><b>Day 2</b><span>高尾山</span></button><button type="button" class="dtab" data-i="2" role="tab"><b>Day 3</b><span>迪士尼</span></button><button type="button" class="dtab" data-i="3" role="tab"><b>Day 4</b><span>人形町</span></button><button type="button" class="dtab" data-i="4" role="tab"><b>Day 5</b><span>返程</span></button></div>
-<div class="days"><article class="day card k-air" id="d1203" data-i="0"><header><div class="dt"><b>12/3</b><span>週四</span></div><div class="dh"><span class="city">抵達東京<em class="today-badge" hidden>今天</em></span><h3>桃園 → 成田，入住秋葉原</h3></div></header>
-<ul class="tl"><li class="it flight"><span class="lab">10:10</span><div class="ib"><span class="t"><span class="tag">航班</span>JX802 桃園 T1 → 成田 T2</span><span class="note">14:20 抵達。托運 23 公斤，要先填好入境 QR</span></div></li><li class="it"><span class="lab dot"></span><div class="ib"><span class="t"><span class="tag">交通</span>京成 Skyliner 到日暮里站 <a class="map" href="https://www.google.com/maps/search/?api=1&query=Nippori%20Station" target="_blank" rel="noopener">地圖</a></span><span class="note">在成田機場搭乘，到「日暮里站」下車</span></div></li><li class="it"><span class="lab dot"></span><div class="ib"><span class="t"><span class="tag">交通</span>轉乘 JR 山手線到秋葉原站 <a class="map" href="https://www.google.com/maps/search/?api=1&query=Akihabara%20Station" target="_blank" rel="noopener">地圖</a></span><span class="note">在日暮里站同站轉乘，直達秋葉原站</span></div></li><li class="it"><span class="lab">晚餐</span><div class="ib"><span class="t"><span class="tag">餐飲</span>自由安排</span></div></li></ul><div class="hotel"><span class="tag">住宿</span><div class="hbody"><strong>JR East Hotel Mets Premier Akihabara</strong><span class="addr">1-17-4 Sotokanda, Chiyoda-ku, Tokyo 101-0021</span>
-<div class="hact"><a href="https://www.google.com/maps/search/?api=1&query=JR%20East%20Hotel%20Mets%20Premier%20Akihabara%2C%201-17-4%20Sotokanda%2C%20Chiyoda-ku%2C%20Tokyo" target="_blank" rel="noopener">地圖</a><button type="button" class="copy" data-copy="1-17-4 Sotokanda, Chiyoda-ku, Tokyo 101-0021">複製地址</button><button type="button" class="copy" data-copy="+81 3-5294-1011">複製電話</button><span class="tel">+81 3-5294-1011</span></div></div></div></article>
-<article class="day card k-hike" id="d1204" data-i="1"><header><div class="dt"><b>12/4</b><span>週五</span></div><div class="dh"><span class="city">賞楓<em class="today-badge" hidden>今天</em></span><h3>高尾山一日遊</h3></div></header>
-<ul class="tl"><li class="it"><span class="lab dot"></span><div class="ib"><span class="t"><span class="tag">交通</span>秋葉原 JR → 新宿 → 京王線到高尾山口 <a class="map" href="https://www.google.com/maps/search/?api=1&query=Takaosanguchi%20Station" target="_blank" rel="noopener">地圖</a></span><span class="note">買京王「高尾山套票」：新宿往返高尾山口車票，加高尾登山電鐵（纜車或吊椅）來回票</span></div></li><li class="it"><span class="lab dot"></span><div class="ib"><span class="t">清瀧站搭纜車 → 霞台展望台 <a class="map" href="https://www.google.com/maps/search/?api=1&query=Takao%20Tozan%20Cable%20Car%20Kiyotaki%20Station" target="_blank" rel="noopener">地圖</a></span></div></li><li class="it"><span class="lab dot"></span><div class="ib"><span class="t">1 號路線 <a class="map" href="https://www.google.com/maps/search/?api=1&query=Takaosan%20Yakuo-in" target="_blank" rel="noopener">地圖</a></span><span class="note">章魚杉、藥王院、高尾山山頂</span></div></li><li class="it"><span class="lab">午餐</span><div class="ib"><span class="t"><span class="tag">餐飲</span>自由安排</span></div></li><li class="it"><span class="lab dot"></span><div class="ib"><span class="t"><span class="tag">餐飲</span>搭纜車下山，逛高尾山商店街 <a class="map" href="https://www.google.com/maps/search/?api=1&query=Takaosanguchi%20Station" target="_blank" rel="noopener">地圖</a></span><span class="note">天狗燒、烤糰子</span></div></li><li class="it"><span class="lab">晚餐</span><div class="ib"><span class="t"><span class="tag">餐飲</span>自由安排</span></div></li><li class="it"><span class="lab dot"></span><div class="ib"><span class="t"><span class="tag">提醒</span>楓葉狀況</span><span class="note">weathernews 11/13：約 6 成已變色，預測 11/17 前後進入見頃，12/4 前後開始落葉。12/4 接近尾聲，出發前再確認</span></div></li><li class="it"><span class="lab dot"></span><div class="ib"><span class="t"><span class="tag">活動</span>纜車沿線夜間點燈</span><span class="note">日落到 20:30，週五、六、日與假日，到 12/6 為止</span></div></li></ul><a class="ext" href="https://www.funliday.com/posts/takao-mountain/" target="_blank" rel="noopener">高尾山一日遊參考文章</a><a class="ext" href="https://weathernews.jp/koyo/spot/24401/" target="_blank" rel="noopener">高尾山楓葉狀況（weathernews）</a><div class="hotel"><span class="tag">住宿</span><div class="hbody"><strong>JR East Hotel Mets Premier Akihabara</strong><span class="addr">1-17-4 Sotokanda, Chiyoda-ku, Tokyo 101-0021</span>
-<div class="hact"><a href="https://www.google.com/maps/search/?api=1&query=JR%20East%20Hotel%20Mets%20Premier%20Akihabara%2C%201-17-4%20Sotokanda%2C%20Chiyoda-ku%2C%20Tokyo" target="_blank" rel="noopener">地圖</a><button type="button" class="copy" data-copy="1-17-4 Sotokanda, Chiyoda-ku, Tokyo 101-0021">複製地址</button><button type="button" class="copy" data-copy="+81 3-5294-1011">複製電話</button><span class="tel">+81 3-5294-1011</span></div></div></div></article>
-<article class="day card k-disney" id="d1205" data-i="2"><header><div class="dt"><b>12/5</b><span>週六</span></div><div class="dh"><span class="city">迪士尼<em class="today-badge" hidden>今天</em></span><h3>東京迪士尼樂園（陸地）</h3></div></header>
-<ul class="tl"><li class="it"><span class="lab">全天</span><div class="ib"><span class="t"><span class="tag">提醒</span>東京迪士尼樂園 <a class="map" href="https://www.google.com/maps/search/?api=1&query=Tokyo%20Disneyland" target="_blank" rel="noopener">地圖</a></span><span class="note">12/5 營業 9:00–21:00。營業時間可能變更，出發前再確認。入園前先綁定 QR code</span></div></li><li class="it"><span class="lab dot"></span><div class="ib"><span class="t"><span class="tag">交通</span>秋葉原 JR → 東京站 → 京葉線到舞濱站 <a class="map" href="https://www.google.com/maps/search/?api=1&query=Maihama%20Station" target="_blank" rel="noopener">地圖</a></span></div></li><li class="it"><span class="lab dot"></span><div class="ib"><span class="t">預約等候卡 Standby Pass</span></div></li><li class="it"><span class="lab dot"></span><div class="ib"><span class="t"><span class="tag">DPA</span>美女與野獸</span><span class="note">迪士尼尊享卡 DPA</span></div></li><li class="it"><span class="lab dot"></span><div class="ib"><span class="t"><span class="tag">DPA</span>小熊維尼獵蜜記</span><span class="note">迪士尼尊享卡 DPA</span></div></li><li class="it"><span class="lab dot"></span><div class="ib"><span class="t">怪獸電力公司</span></div></li><li class="it"><span class="lab">12:45</span><div class="ib"><span class="t"><span class="tag">遊行</span>Toys Wondrous Christmas! 聖誕限定遊行</span></div></li><li class="it"><span class="lab dot"></span><div class="ib"><span class="t">飛濺山 / 巨雷山</span></div></li><li class="it"><span class="lab dot"></span><div class="ib"><span class="t"><span class="tag">DPA</span>幽靈公館</span><span class="note">迪士尼尊享卡 DPA</span></div></li><li class="it"><span class="lab dot"></span><div class="ib"><span class="t">杯麵歡樂之旅</span></div></li><li class="it"><span class="lab">19:00</span><div class="ib"><span class="t"><span class="tag">遊行</span>Electrical Parade Dreamlights 夜間燈光遊行</span><span class="note">非常推薦！</span></div></li><li class="it"><span class="lab">20:30</span><div class="ib"><span class="t"><span class="tag">煙火</span>Starbright Christmas 煙火</span></div></li></ul><a class="ext" href="https://www.tokyodisneyresort.jp/tc/tdl/monthly/calendar/202612/" target="_blank" rel="noopener">官方營業日曆</a><div class="hotel"><span class="tag">住宿</span><div class="hbody"><strong>JR East Hotel Mets Premier Akihabara</strong><span class="addr">1-17-4 Sotokanda, Chiyoda-ku, Tokyo 101-0021</span>
-<div class="hact"><a href="https://www.google.com/maps/search/?api=1&query=JR%20East%20Hotel%20Mets%20Premier%20Akihabara%2C%201-17-4%20Sotokanda%2C%20Chiyoda-ku%2C%20Tokyo" target="_blank" rel="noopener">地圖</a><button type="button" class="copy" data-copy="1-17-4 Sotokanda, Chiyoda-ku, Tokyo 101-0021">複製地址</button><button type="button" class="copy" data-copy="+81 3-5294-1011">複製電話</button><span class="tel">+81 3-5294-1011</span></div></div></div></article>
-<article class="day card k-free" id="d1206" data-i="3"><header><div class="dt"><b>12/6</b><span>週日</span></div><div class="dh"><span class="city">東京市區<em class="today-badge" hidden>今天</em></span><h3>小網神社與人形町</h3></div></header>
-<ul class="tl"><li class="it"><span class="lab dot"></span><div class="ib"><span class="t">小網神社 <a class="map" href="https://www.google.com/maps/search/?api=1&query=Koami%20Shrine%20Tokyo" target="_blank" rel="noopener">地圖</a></span></div></li><li class="it"><span class="lab">13:30</span><div class="ib"><span class="t"><span class="tag">餐飲</span>人形町今半 人形町本店 <a class="map" href="https://www.google.com/maps/search/?api=1&query=Ningyocho%20Imahan%20Honten%20Tokyo" target="_blank" rel="noopener">地圖</a></span><span class="note">午餐</span></div></li><li class="it"><span class="lab">晚餐</span><div class="ib"><span class="t"><span class="tag">餐飲</span>自由安排</span></div></li></ul><div class="hotel"><span class="tag">住宿</span><div class="hbody"><strong>JR East Hotel Mets Premier Akihabara</strong><span class="addr">1-17-4 Sotokanda, Chiyoda-ku, Tokyo 101-0021</span>
-<div class="hact"><a href="https://www.google.com/maps/search/?api=1&query=JR%20East%20Hotel%20Mets%20Premier%20Akihabara%2C%201-17-4%20Sotokanda%2C%20Chiyoda-ku%2C%20Tokyo" target="_blank" rel="noopener">地圖</a><button type="button" class="copy" data-copy="1-17-4 Sotokanda, Chiyoda-ku, Tokyo 101-0021">複製地址</button><button type="button" class="copy" data-copy="+81 3-5294-1011">複製電話</button><span class="tel">+81 3-5294-1011</span></div></div></div></article>
-<article class="day card k-air" id="d1207" data-i="4"><header><div class="dt"><b>12/7</b><span>週一</span></div><div class="dh"><span class="city">返程<em class="today-badge" hidden>今天</em></span><h3>東京 → 桃園</h3></div></header>
-<ul class="tl"><li class="it"><span class="lab">17:00</span><div class="ib"><span class="t"><span class="tag">交通</span>出發前往機場 <a class="map" href="https://www.google.com/maps/search/?api=1&query=Narita%20Airport%20Terminal%202" target="_blank" rel="noopener">地圖</a></span></div></li><li class="it"><span class="lab dot"></span><div class="ib"><span class="t"><span class="tag">提醒</span>提早到機場退稅</span></div></li><li class="it flight"><span class="lab">20:10</span><div class="ib"><span class="t"><span class="tag">航班</span>JX805 成田 T2 → 桃園 T1</span><span class="note">23:20 抵達。托運 23 公斤</span></div></li></ul></article>
-</div>
-</div></section>
+  <!-- 航班 -->
+  <section id="flight">
+    <h2 style="--c:var(--water)" class="rv">航班</h2>
+    <div class="tickets">
+      <article class="card ticket rv">
+        <div class="tk-top y">
+          <span class="tk-dir">去程</span><span>12/3（四）</span><span class="tk-al">星宇航空 JX802</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-st"><b>TPE</b><span>桃園 T1</span><time>10:10</time></div>
+          <div class="tk-mid" aria-hidden="true">
+            <svg viewBox="0 0 80 40"><path class="a-dash" d="M4 20H76" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 7" fill="none"/><g class="a-bob svg-box"><use href="#plane" transform="translate(40 20) scale(.6)"/></g></svg>
+          </div>
+          <div class="tk-st r"><b>NRT</b><span>東京成田 T2</span><time>14:20</time></div>
+        </div>
+        <div class="tk-perf"></div>
+        <ul class="tk-info">
+          <li class="tag y">托運 23 公斤</li>
+          <li class="tag c">要填入境 QR</li>
+        </ul>
+      </article>
+      <article class="card ticket rv">
+        <div class="tk-top w">
+          <span class="tk-dir">回程</span><span>12/7（一）</span><span class="tk-al">星宇航空 JX805</span>
+        </div>
+        <div class="tk-main">
+          <div class="tk-st"><b>NRT</b><span>東京成田 T2</span><time>20:10</time></div>
+          <div class="tk-mid" aria-hidden="true">
+            <svg viewBox="0 0 80 40"><path class="a-dash" d="M4 20H76" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 7" fill="none"/><g class="a-bob svg-box"><use href="#plane" transform="translate(40 20) scale(.6)"/></g></svg>
+          </div>
+          <div class="tk-st r"><b>TPE</b><span>桃園 T1</span><time>23:20</time></div>
+        </div>
+        <div class="tk-perf"></div>
+        <ul class="tk-info">
+          <li class="tag y">托運 23 公斤</li>
+          <li class="tag g">提早去機場退稅</li>
+        </ul>
+      </article>
+    </div>
+  </section>
 
-<section class="band b1" id="todo"><div class="col">
-<h2>✅ 清單</h2>
-<h5>出發前</h5>
-<div class="grid"><label class="ck"><input type="checkbox" id="ck0"><span>填好入境 QR</span></label><label class="ck"><input type="checkbox" id="ck1"><span>托運行李 23 公斤內（來回）</span></label><label class="ck"><input type="checkbox" id="ck2"><span>12/5 入園前先綁定迪士尼 QR code</span></label><label class="ck"><input type="checkbox" id="ck3"><span>12/7 提早到機場退稅</span></label></div>
-<h5>預訂與購買</h5>
-<div class="grid"><label class="ck"><input type="checkbox" id="ck10"><span>12/4 京王高尾山套票</span></label><label class="ck"><input type="checkbox" id="ck11"><span>12/4 出發前再看高尾山楓葉狀況</span></label><label class="ck"><input type="checkbox" id="ck12"><span>12/5 預約等候卡 Standby Pass</span></label><label class="ck"><input type="checkbox" id="ck13"><span>12/5 迪士尼尊享卡 DPA：美女與野獸、小熊維尼獵蜜記、幽靈公館</span></label></div>
-</div></section>
+  <!-- 每日行程 -->
+  <section id="days">
+    <h2 style="--c:var(--coral)" class="rv">每日行程</h2>
+    <div class="tabs" id="tabs" role="tablist" aria-label="選擇日期"></div>
+    <div id="panels"></div>
+  </section>
 
-<section class="band b2" id="hotels"><div class="col">
-<h2>🏨 住宿</h2>
-<div class="hotels">
-<div class="hcard card k-free"><div class="city">秋葉原・12/3 – 12/7・4 晚</div><h3>JR East Hotel Mets Premier Akihabara</h3><div class="hotel"><span class="tag">住宿</span><div class="hbody"><strong>JR East Hotel Mets Premier Akihabara</strong><span class="addr">1-17-4 Sotokanda, Chiyoda-ku, Tokyo 101-0021</span>
-<div class="hact"><a href="https://www.google.com/maps/search/?api=1&query=JR%20East%20Hotel%20Mets%20Premier%20Akihabara%2C%201-17-4%20Sotokanda%2C%20Chiyoda-ku%2C%20Tokyo" target="_blank" rel="noopener">地圖</a><button type="button" class="copy" data-copy="1-17-4 Sotokanda, Chiyoda-ku, Tokyo 101-0021">複製地址</button><button type="button" class="copy" data-copy="+81 3-5294-1011">複製電話</button><span class="tel">+81 3-5294-1011</span></div></div></div></div>
-</div>
-<p class="foot">資料來源：行程表「2026東京」；楓葉狀況為 weathernews（11/13 基準），迪士尼營業時間為東京迪士尼度假區官方日曆，高尾山活動為 Jorudan 10/23 的整理。</p>
-</div></section>
+  <!-- 待辦 -->
+  <section id="todo">
+    <h2 style="--c:var(--green)" class="rv">待辦清單</h2>
+    <div class="card rv" data-list="todo">
+      <div class="prog"><span class="pc">0/0</span><div class="bar"><i></i></div><button class="reset" type="button">重置</button></div>
+      <div class="cl" id="todoList"></div>
+      <p class="hint">依行程備註整理，打勾只記在你自己的手機上，不會同步給別人。</p>
+    </div>
+  </section>
 
-<div class="pillbar" id="skins" role="group" aria-label="換風格"><button type="button" class="sk on" data-skin="maple"><span aria-hidden="true">🍁</span>楓</button><button type="button" class="sk" data-skin="storybook"><span aria-hidden="true">🎨</span>繪本</button><button type="button" class="sk" data-skin="journal"><span aria-hidden="true">📒</span>手帳</button><button type="button" class="sk" data-skin="magazine"><span aria-hidden="true">📰</span>雜誌</button></div>
+  <!-- 住宿 -->
+  <section id="hotel">
+    <h2 style="--c:var(--water)" class="rv">住宿資訊</h2>
+    <article class="card hotel rv">
+      <svg class="hsvg" viewBox="0 0 360 150" role="img" aria-label="插畫：秋葉原車站旁的飯店大樓">
+        <rect width="360" height="150" fill="#A8D3E6"/>
+        <circle cx="52" cy="38" r="18" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/>
+        <g class="a-cloud1"><use href="#cs" x="226" y="20" fill="#FFFCF6" stroke="#3E3A39" stroke-width="6" stroke-linejoin="round"/><use href="#cs" x="226" y="20" fill="#FFFCF6"/></g>
+        <!-- 後方小樓 -->
+        <rect x="20" y="78" width="62" height="72" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/>
+        <rect x="278" y="64" width="64" height="86" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/>
+        <g fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.2"><rect x="30" y="90" width="12" height="12" rx="2"/><rect x="58" y="90" width="12" height="12" rx="2"/><rect x="30" y="114" width="12" height="12" rx="2"/><rect x="58" y="114" width="12" height="12" rx="2"/><rect x="290" y="78" width="12" height="12" rx="2"/><rect x="318" y="78" width="12" height="12" rx="2"/><rect x="290" y="104" width="12" height="12" rx="2"/><rect x="318" y="104" width="12" height="12" rx="2"/></g>
+        <!-- 主樓 -->
+        <rect x="108" y="22" width="144" height="128" rx="6" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/>
+        <rect x="100" y="16" width="160" height="12" rx="5" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
+        <g stroke="#3E3A39" stroke-width="2.4">
+          <rect x="122" y="40" width="20" height="16" rx="3" fill="#FFFCF6"/>
+          <rect class="a-win" x="152" y="40" width="20" height="16" rx="3" fill="#F6D27A"/>
+          <rect x="182" y="40" width="20" height="16" rx="3" fill="#FFFCF6"/>
+          <rect class="a-win w2" x="212" y="40" width="20" height="16" rx="3" fill="#F6D27A"/>
+          <rect class="a-win w3" x="122" y="68" width="20" height="16" rx="3" fill="#F6D27A"/>
+          <rect x="152" y="68" width="20" height="16" rx="3" fill="#FFFCF6"/>
+          <rect class="a-win" x="182" y="68" width="20" height="16" rx="3" fill="#F6D27A"/>
+          <rect x="212" y="68" width="20" height="16" rx="3" fill="#FFFCF6"/>
+          <rect x="122" y="96" width="20" height="16" rx="3" fill="#FFFCF6"/>
+          <rect class="a-win w2" x="152" y="96" width="20" height="16" rx="3" fill="#F6D27A"/>
+          <rect x="182" y="96" width="20" height="16" rx="3" fill="#FFFCF6"/>
+          <rect class="a-win w3" x="212" y="96" width="20" height="16" rx="3" fill="#F6D27A"/>
+        </g>
+        <path d="M156 150 V128 Q156 118 180 118 Q204 118 204 128 V150Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
+        <path d="M180 120 V150" stroke="#3E3A39" stroke-width="2.5"/>
+        <rect x="-4" y="146" width="368" height="8" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/>
+      </svg>
+      <div class="hbody">
+        <h3>JR East Hotel Mets Premier Akihabara</h3>
+        <div class="stay">
+          <div class="y"><small>入住</small><b>12/3（四）</b></div>
+          <span class="n">4 晚</span>
+          <div class="c"><small>退房</small><b>12/7（一）</b></div>
+        </div>
+        <div class="hrows">
+          <div class="hr"><span class="tag g">地址</span><span id="addr">1-17-4 Sotokanda, Chiyoda-ku, 東京, 日本, 101-0021</span></div>
+          <div class="hr"><span class="tag w">電話</span><a href="tel:+81352941011">+81 3-5294-1011</a></div>
+        </div>
+        <div class="btns">
+          <a class="btn w" href="https://www.google.com/maps/search/?api=1&amp;query=JR+East+Hotel+Mets+Premier+Akihabara" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>開啟地圖</a>
+          <a class="btn g" href="tel:+81352941011">
+            <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>撥打電話</a>
+          <button class="btn y" type="button" id="copyAddr">
+            <svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>複製地址</button>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- 出發前 -->
+  <section id="pre">
+    <h2 style="--c:var(--yellow)" class="rv">出發前清單</h2>
+    <div class="card rv" data-list="pre">
+      <div class="prog"><span class="pc">0/0</span><div class="bar"><i></i></div><button class="reset" type="button">重置</button></div>
+      <div class="cl" id="preList"></div>
+      <p class="hint">這份是常見的出國準備項目，可依自己的習慣增減。</p>
+    </div>
+  </section>
+
+  <!-- 行李 -->
+  <section id="pack">
+    <h2 style="--c:var(--coral)" class="rv">行李清單</h2>
+    <div class="card rv" data-list="pack">
+      <div class="prog"><span class="pc">0/0</span><div class="bar"><i></i></div><button class="reset" type="button">重置</button></div>
+      <div id="packList"></div>
+      <p class="hint">托運每趟 23 公斤，回程記得替戰利品留點空間。</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <svg viewBox="0 0 120 70" aria-hidden="true">
+    <rect x="-2" y="58" width="124" height="14" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/>
+    <g class="a-wave svg-box"><circle cx="60" cy="34" r="22" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/>
+    <circle cx="51" cy="32" r="2.6" fill="#3E3A39"/><circle cx="69" cy="32" r="2.6" fill="#3E3A39"/>
+    <path d="M53 41 Q60 48 67 41" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="45" cy="39" r="4" fill="#F2A497"/><circle cx="75" cy="39" r="4" fill="#F2A497"/></g>
+  </svg>
+  <p>いってきます！旅途愉快</p>
+  <small>行程資料來自「行程」試算表</small>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><p style="text-align:center;padding:20px">請開啟 JavaScript 以顯示完整行程。</p></noscript>
 
 <script>
+document.documentElement.classList.add('js');
 
-(function () {
-  var DAYS = [{"c": "抵達東京", "t": "桃園 → 成田，入住秋葉原", "id": "d1203"}, {"c": "賞楓", "t": "高尾山一日遊", "id": "d1204"}, {"c": "迪士尼", "t": "東京迪士尼樂園（陸地）", "id": "d1205"}, {"c": "東京市區", "t": "小網神社與人形町", "id": "d1206"}, {"c": "返程", "t": "東京 → 桃園", "id": "d1207"}];
-  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) {} return null; }
-  var root = document.documentElement;
-  function setSkin(s) {
-    if (s === 'maple') root.removeAttribute('data-skin'); else root.setAttribute('data-skin', s);
-    document.querySelectorAll('.sk').forEach(function (b) { b.classList.toggle('on', b.dataset.skin === s); });
-  }
-  var saved = store('tokyo26-skin'); if (saved) setSkin(saved);
-  document.querySelectorAll('.sk').forEach(function (b) { b.addEventListener('click', function () { setSkin(b.dataset.skin); store('tokyo26-skin', b.dataset.skin); }); });
+/* ========== 資料 ========== */
+const TRIP = {
+  depart: '2026-12-03T10:10:00+08:00',
+  arrive: '2026-12-07T23:20:00+08:00'
+};
+const HOTEL_ADDR = '1-17-4 Sotokanda, Chiyoda-ku, 東京, 日本, 101-0021';
+const HOTEL_NAME = 'JR East Hotel Mets Premier Akihabara';
+const HOTEL_SUB = '1-17-4 Sotokanda, Chiyoda-ku';
 
-  document.querySelectorAll('.ck input').forEach(function (c) {
-    c.checked = store('tokyo26-' + c.id) === '1';
-    c.addEventListener('change', function () { store('tokyo26-' + c.id, c.checked ? '1' : '0'); });
-  });
-  function sel(b) {
-    var t = document.createElement('textarea'); t.value = b.dataset.copy; document.body.appendChild(t); t.select();
-    try { document.execCommand('copy'); b.textContent = '已複製'; } catch (e) {} document.body.removeChild(t);
-  }
-  document.querySelectorAll('.copy').forEach(function (b) {
-    var label = b.textContent;
-    b.addEventListener('click', function () {
-      var done = function () { b.textContent = '已複製'; setTimeout(function () { b.textContent = label; }, 1500); };
-      try { navigator.clipboard.writeText(b.dataset.copy).then(done, function () { sel(b); }); } catch (e) { sel(b); }
-    });
-  });
+/* type: fly 航班 / move 交通 / spot 景點 / eat 美食 / stay 住宿 / free 自由
+   modes: 交通方式彩色標籤；chips: 其他標籤；must: true 會標「必去」 */
+const DAYS = [
+  { iso:'2026-12-03', d:'12/3', wd:'四', color:'water', title:'出發！銀座與六本木之夜',
+    sub:'落地後逛東京車站和銀座，晚上六本木吃串燒、看點燈',
+    items:[
+      {time:'10:10', type:'fly', title:'桃園 T1 起飛', modes:['飛機'], note:'星宇航空 JX802 ・ 托運 23 公斤 ・ 要填入境 QR'},
+      {time:'14:20', type:'fly', title:'抵達東京成田 T2', modes:['飛機'], note:'入境前先準備好入境 QR'},
+      {type:'move', title:'成田機場 → 日暮里 → 秋葉原', modes:['Skyliner','JR'],
+       note:'在成田機場搭京成 Skyliner 到「日暮里站」，同站轉乘 JR 山手線，直達「秋葉原站」。'},
+      {type:'stay', title:'飯店放行李', note:HOTEL_NAME},
+      {type:'spot', title:'GINZA SIX・Uniqlo 銀座旗艦店'},
+      {type:'eat', title:'咖啡 X coffee GINZA', note:'出門前先確認營業時間。'},
+      {type:'move', title:'銀座 → 有樂町 → 丸之內仲通', modes:['步行'], note:'天黑後沿著點燈的丸之內仲通往北散步。'},
+      {type:'spot', title:'東京車站夜景與丸之內點燈', must:true, note:'丸之內仲通 12 月點燈到 24:00；行幸通 11/27～12/25 點燈 16:00～24:00，還有聖誕樹和市集。'},
+      {type:'move', title:'東京站 → 六本木', modes:['丸之內線','日比谷線'], note:'在霞ヶ関轉日比谷線，19:15 左右出發比較從容。'},
+      {time:'19:45', type:'eat', title:'晚餐 Joumon 六本木店', note:'博多串燒 ・ with 蔡'},
+      {type:'spot', title:'六本木之丘點燈', note:'17:00～22:00，飯後散步過去。'},
+      {type:'stay', title:'回飯店休息', note:HOTEL_SUB}
+    ]},
+  { iso:'2026-12-04', d:'12/4', wd:'五', color:'green', title:'高尾山一日遊＋新宿',
+    sub:'上午纜車上山登頂，下午回新宿喝咖啡、逛街',
+    items:[
+      {type:'move', title:'秋葉原 → 新宿 → 高尾山口', modes:['JR','京王線'],
+       note:'買京王「高尾山套票」：含新宿往返高尾山口車票，以及高尾登山電鐵（纜車或吊椅）來回票。'},
+      {type:'move', title:'清瀧站搭纜車上山', modes:['纜車']},
+      {type:'spot', title:'霞台展望台'},
+      {type:'spot', title:'1 號路線：章魚杉、藥王院'},
+      {type:'spot', title:'高尾山山頂', must:true, note:'1 號路線的終點，記得拍照留念。'},
+      {type:'move', title:'搭纜車下山', modes:['纜車']},
+      {type:'spot', title:'高尾山商店街', note:'天狗燒、烤糰子。'},
+      {type:'eat', title:'午餐 高橋家', note:'蕎麥麵 ・ 中午很多人排隊，避開 12:00～13:00 比較好。'},
+      {type:'move', title:'高尾山口 → 新宿', modes:['京王線']},
+      {type:'eat', title:'咖啡 COVERT COFFEE ROASTERY', note:'藏在新宿地下的小咖啡店。'},
+      {type:'eat', title:'下午茶 Pomme d\'Amour Tokyo', note:'新宿 5 丁目。'},
+      {type:'spot', title:'新宿購物', note:'LUMINE EST、伊勢丹 Men\'s 館、Alpen 新宿旗艦店。'},
+      {time:'21:30', type:'eat', title:'居酒屋 塚田農場', note:'北海道シントク町 ・ with 林同學'},
+      {type:'stay', title:'回飯店休息', note:HOTEL_SUB}
+    ],
+    link:{href:'https://www.funliday.com/posts/takao-mountain/', text:'高尾山攻略（Funliday）'}
+  },
+  { iso:'2026-12-05', d:'12/5', wd:'六', color:'yellow', title:'東京迪士尼樂園（陸地）',
+    sub:'聖誕限定的一天，看完夜間遊行再去吃鴨 to 蔥',
+    items:[
+      {type:'free', title:'入園前先綁定 QR code', chips:['準備']},
+      {type:'move', title:'秋葉原 → 東京站 → 舞濱站', modes:['JR','京葉線']},
+      {type:'spot', title:'預約等候卡 Standby Pass', chips:['樂園']},
+      {type:'spot', title:'美女與野獸', chips:['DPA 迪士尼尊享卡']},
+      {type:'spot', title:'小熊維尼獵蜜記／怪獸電力公司'},
+      {type:'spot', title:'抽聖誕扭蛋'},
+      {time:'12:45', type:'spot', title:'Toys Wondrous Christmas! 聖誕限定遊行', note:'時間以當天 App 為準。'},
+      {type:'spot', title:'巨雷山／幽靈公館／杯麵歡樂之旅／加勒比海盜'},
+      {time:'19:00', type:'spot', must:true, title:'Electrical Parade Dreamlights 夜間燈光遊行', note:'非常推薦！時間以當天 App 為準。'},
+      {type:'move', title:'舞濱站 → 東京站 → 御徒町站', modes:['京葉線','JR']},
+      {type:'eat', title:'晚餐 鴨 to 蔥', note:'御徒町站走路 3 分鐘，營業到 22:30，湯頭賣完就提早收，晚到要有備案。'},
+      {type:'stay', title:'回飯店休息', note:'御徒町到秋葉原只要一站。'}
+    ]},
+  { iso:'2026-12-06', d:'12/6', wd:'日', color:'coral', title:'No.4 早餐與渋谷原宿',
+    sub:'一早排早餐，接著代代木公園、渋谷、原宿、表參道',
+    items:[
+      {time:'07:45', type:'eat', title:'早餐 No.4', note:'8 點開門，7:45 先去排隊，門口用機器抽號碼牌。'},
+      {type:'eat', title:'咖啡 Coffee Supreme Tokyo', note:'代代木公園站附近。'},
+      {type:'spot', title:'代々木公園'},
+      {type:'eat', title:'午餐 EDW yellow Shibuya', note:'週日 11:30 開門，不能訂位。'},
+      {type:'spot', title:'SHIBUYA109'},
+      {type:'spot', title:'渋谷'},
+      {type:'spot', title:'原宿'},
+      {type:'spot', title:'表參道', note:'有空可順路去神宮外苑銀杏並木，從表參道搭銀座線一站。'},
+      {type:'eat', title:'晚餐 麵散'},
+      {type:'stay', title:'回飯店休息', note:HOTEL_SUB}
+    ]},
+  { iso:'2026-12-07', d:'12/7', wd:'一', color:'water', title:'東大銀杏與日本橋・回家',
+    sub:'早上賞銀杏，中午吃壽喜燒，喝完咖啡出發去成田',
+    items:[
+      {type:'free', title:'退房，行李寄放飯店', chips:['準備'], note:'證交所不能帶行李箱進去。'},
+      {type:'spot', title:'東大銀杏並木', must:true, note:'平日早上人少、光線好，最好拍。'},
+      {type:'spot', title:'小網神社', note:'離證交所走路幾分鐘。'},
+      {type:'spot', title:'東京證交所（東證 Arrows）', note:'平日 9:00～16:30，最後入館 16:00。'},
+      {time:'12:30', type:'eat', title:'午餐 山笑 壽喜燒', note:'中午人多，記得先訂位。'},
+      {type:'eat', title:'咖啡 Glitch Coffee GINZA', note:'東銀座站旁，營業到 18:00。'},
+      {type:'move', title:'東銀座 → 秋葉原拿行李', modes:['日比谷線'], note:'日比谷線直達，不用轉車。'},
+      {time:'16:30', type:'move', title:'出發前往成田', modes:['JR','Skyliner'], note:'秋葉原 → 日暮里轉 Skyliner。到機場先做退稅的海關確認，再去托運行李。'},
+      {time:'20:10', type:'fly', title:'東京成田 T2 起飛', modes:['飛機'], note:'星宇航空 JX805 ・ 托運 23 公斤'},
+      {time:'23:20', type:'fly', title:'抵達桃園 T1', modes:['飛機'], note:'旅途結束，歡迎回家。'}
+    ]}
+];
 
-  function showDay(i) {
-    document.querySelectorAll('.day').forEach(function (d) { d.hidden = +d.dataset.i !== i; });
-    var box = document.getElementById('daytabs');
-    document.querySelectorAll('.dtab').forEach(function (t) {
-      var on = +t.dataset.i === i; t.classList.toggle('on', on); t.setAttribute('aria-selected', on ? 'true' : 'false');
-      if (on) box.scrollLeft = t.offsetLeft - (box.clientWidth - t.offsetWidth) / 2;
-    });
-  }
-  document.querySelectorAll('.dtab').forEach(function (b) { b.addEventListener('click', function () { showDay(+b.dataset.i); }); });
-  var pv = document.getElementById('pv');
-  function today() {
-    if (pv.value) { var p = pv.value.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
-    var n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate());
-  }
-  function renderNow() {
-    var diff = Math.round((today() - new Date(2026, 11, 3)) / 86400000);
-    var L = document.getElementById('nowLab'), B = document.getElementById('nowBig'), S = document.getElementById('nowSmall'), T = document.getElementById('nowTxt');
-    document.querySelectorAll('.day').forEach(function (d) { d.classList.remove('is-today'); d.querySelector('.today-badge').hidden = true; });
-    document.querySelectorAll('.dtab').forEach(function (t) { t.classList.remove('today'); });
-    if (diff < 0) { L.textContent = '距離出發'; B.textContent = (-diff) + ' 天'; S.textContent = ''; T.textContent = '12/3 早上從桃園出發，JX802 10:10 起飛。'; }
-    else if (diff < DAYS.length) {
-      var d = DAYS[diff]; L.textContent = '旅程進行中'; B.textContent = 'Day ' + (diff + 1); S.textContent = '/ ' + DAYS.length; T.textContent = d.c + '・' + d.title;
-      var el = document.getElementById(d.id); el.classList.add('is-today'); el.querySelector('.today-badge').hidden = false;
-      var tt = document.querySelector('.dtab[data-i="' + diff + '"]'); if (tt) { tt.classList.add('today'); showDay(diff); }
-    } else { L.textContent = '這趟旅程'; B.textContent = '已完成'; S.textContent = ''; T.textContent = '12/3 – 12/7，東京 5 天 4 夜。'; }
-  }
-  pv.addEventListener('input', renderNow);
-  document.getElementById('pvx').addEventListener('click', function () { pv.value = ''; renderNow(); });
-  showDay(0);
-  renderNow();
+const TODO = [
+  {id:'u1', text:'填寫日本入境 QR（Visit Japan Web）', sub:'12/3'},
+  {id:'u2', text:'購買京王「高尾山套票」', sub:'12/4'},
+  {id:'u3', text:'綁定迪士尼入園 QR code', sub:'12/5 前'},
+  {id:'u4', text:'預約等候卡 Standby Pass', sub:'12/5'},
+  {id:'u5', text:'購買迪士尼尊享卡 DPA：美女與野獸', sub:'12/5'},
+  {id:'u6', text:'No.4 早餐 7:45 先去排隊', sub:'12/6'},
+  {id:'u7', text:'山笑壽喜燒先訂位', sub:'12/7'},
+  {id:'u8', text:'退房後行李寄放飯店（證交所不能帶行李箱）', sub:'12/7'},
+  {id:'u9', text:'提早到機場辦退稅：先海關確認，再托運', sub:'12/7'},
+  {id:'u10', text:'托運行李不超過 23 公斤（去程與回程）', sub:'12/3・12/7'}
+];
 
-  var links = Array.prototype.slice.call(document.querySelectorAll('#tabs a'));
-  var secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
-  function onScroll() {
-    var y = window.scrollY + 120, cur = 0;
-    secs.forEach(function (s, i) { if (s.offsetTop <= y) cur = i; });
-    links.forEach(function (a, i) { a.classList.toggle('on', i === cur); });
-    if (links[cur]) links[cur].scrollIntoView({ block: 'nearest', inline: 'center' });
+const PRE = [
+  {id:'p1', text:'確認護照效期'},
+  {id:'p2', text:'線上報到、確認座位（JX802 / JX805）'},
+  {id:'p3', text:'準備 eSIM、網卡或漫遊方案'},
+  {id:'p4', text:'準備日幣現金與信用卡'},
+  {id:'p5', text:'設定 Suica 或其他交通 IC 卡'},
+  {id:'p6', text:'投保旅遊平安險、不便險'},
+  {id:'p7', text:'下載離線地圖與電車轉乘 App'},
+  {id:'p8', text:'機票、訂房、票券截圖存手機，離線也能看'},
+  {id:'p9', text:'出發前一週查東京氣溫，調整穿搭'}
+];
+const PACK = [
+  {g:'證件與財物', c:'y', items:[
+    {id:'k1', text:'護照'}, {id:'k2', text:'日幣現金、信用卡'},
+    {id:'k3', text:'機票與入境 QR 截圖'}, {id:'k4', text:'迪士尼票券與 QR code'}]},
+  {g:'3C 用品', c:'w', items:[
+    {id:'k5', text:'手機、充電線'}, {id:'k6', text:'行動電源（要手提上機，不能托運）'},
+    {id:'k7', text:'多孔充電器'}, {id:'k8', text:'耳機'}]},
+  {g:'衣物（12 月偏冷）', c:'c', items:[
+    {id:'k9', text:'防風保暖外套'}, {id:'k10', text:'發熱衣、洋蔥式穿搭'},
+    {id:'k11', text:'圍巾、手套、帽子'}, {id:'k12', text:'好走的鞋（爬高尾山、逛迪士尼）'},
+    {id:'k13', text:'換洗衣物、襪子'}, {id:'k14', text:'折疊傘或輕便雨衣'}]},
+  {g:'盥洗與藥品', c:'g', items:[
+    {id:'k15', text:'個人藥品'}, {id:'k16', text:'保濕乳液、護唇膏'},
+    {id:'k17', text:'口罩'}, {id:'k18', text:'暖暖包'}]},
+  {g:'其他', c:'p', items:[
+    {id:'k19', text:'小背包（高尾山、迪士尼用）'}, {id:'k20', text:'環保購物袋'},
+    {id:'k21', text:'水壺'}, {id:'k22', text:'零錢包'}]}
+];
+
+/* ========== 日期插畫 ========== */
+const INK = '#3E3A39';
+const ILL = [
+`<svg viewBox="0 0 320 110" role="img" aria-label="插畫：飛機飛越雲層">
+  <rect width="320" height="110" fill="#A8D3E6"/>
+  <circle cx="276" cy="30" r="16" fill="#F6D27A" stroke="${INK}" stroke-width="3" class="a-sun svg-box"/>
+  <g class="a-cloud1"><use href="#cs" x="14" y="16" fill="#FFFCF6" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/><use href="#cs" x="14" y="16" fill="#FFFCF6"/></g>
+  <g class="a-cloud2"><use href="#cs" x="222" y="66" fill="#FFFCF6" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/><use href="#cs" x="222" y="66" fill="#FFFCF6"/></g>
+  <path class="a-dash" d="M20 92 Q100 56 170 66" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9"/>
+  <g class="a-bob svg-box"><use href="#plane" transform="translate(196 62) scale(1.5)"/></g>
+</svg>`,
+`<svg viewBox="0 0 320 110" role="img" aria-label="插畫：高尾山與纜車">
+  <rect width="320" height="110" fill="#A8D3E6"/>
+  <circle cx="278" cy="26" r="14" fill="#F6D27A" stroke="${INK}" stroke-width="3" class="a-sun svg-box"/>
+  <g class="a-cloud1"><use href="#cs" x="196" y="10" fill="#FFFCF6" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/><use href="#cs" x="196" y="10" fill="#FFFCF6"/></g>
+  <path d="M130 114 L214 56 L300 114Z" fill="#F6D27A" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M10 114 L130 28 L250 114Z" fill="#B9DAA5" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M114 40 L130 28 L146 40 L138 38 L130 44 L122 38Z" fill="#FFFCF6" stroke="${INK}" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M40 84 L122 26" stroke="${INK}" stroke-width="2.5" stroke-linecap="round"/>
+  <g class="a-cable"><g transform="translate(40 84)"><path d="M0 0V7" stroke="${INK}" stroke-width="2.5"/><rect x="-9" y="7" width="18" height="13" rx="4" fill="#F2A497" stroke="${INK}" stroke-width="2.5"/><rect x="-4" y="10.5" width="8" height="5" rx="1.5" fill="#FFFCF6"/></g></g>
+  <rect x="-4" y="104" width="328" height="10" fill="#B9DAA5" stroke="${INK}" stroke-width="3"/>
+</svg>`,
+`<svg viewBox="0 0 320 110" role="img" aria-label="插畫：聖誕樹與煙火">
+  <rect width="320" height="110" fill="#F6D27A"/>
+  <g class="a-burst svg-box"><use href="#burst" transform="translate(66 44) scale(1.5)" stroke="#F2A497" stroke-width="3.5"/></g>
+  <g class="a-burst b2 svg-box"><use href="#burst" transform="translate(250 38) scale(1.3)" stroke="#A8D3E6" stroke-width="3.5"/></g>
+  <g class="a-burst b3 svg-box"><use href="#burst" transform="translate(160 30) scale(1)" stroke="#FFFCF6" stroke-width="3.5"/></g>
+  <use href="#spark" x="112" y="70" class="a-twinkle svg-box"/>
+  <use href="#spark" x="212" y="78" class="a-twinkle t2 svg-box"/>
+  <use href="#spark" x="20" y="88" class="a-twinkle t3 svg-box"/>
+  <path d="M160 48 L180 76 L170 76 L188 100 L132 100 L150 76 L140 76Z" fill="#B9DAA5" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="160" cy="46" r="6" fill="#F2A497" stroke="${INK}" stroke-width="2.5" class="a-beacon"/>
+  <circle cx="156" cy="84" r="3" fill="#F2A497"/><circle cx="166" cy="92" r="3" fill="#A8D3E6"/>
+  <rect x="-4" y="100" width="328" height="14" fill="#B9DAA5" stroke="${INK}" stroke-width="3"/>
+</svg>`,
+`<svg viewBox="0 0 320 110" role="img" aria-label="插畫：銀杏樹、咖啡杯與鬆餅">
+  <rect width="320" height="110" fill="#A8D3E6"/>
+  <circle cx="290" cy="26" r="14" fill="#F6D27A" stroke="${INK}" stroke-width="3" class="a-sun svg-box"/>
+  <g class="a-cloud1"><use href="#cs" x="170" y="8" fill="#FFFCF6" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/><use href="#cs" x="170" y="8" fill="#FFFCF6"/></g>
+  <g stroke="${INK}" stroke-width="3" stroke-linejoin="round">
+    <rect x="35" y="72" width="6" height="30" fill="${INK}"/>
+    <path d="M14 82 Q12 44 38 18 Q64 44 62 82 Z" fill="#F6D27A"/>
+    <rect x="89" y="76" width="6" height="26" fill="${INK}"/>
+    <path d="M72 86 Q70 54 92 32 Q114 54 112 86 Z" fill="#F6D27A"/>
+    <rect x="273" y="74" width="6" height="28" fill="${INK}"/>
+    <path d="M254 84 Q252 50 276 26 Q300 50 298 84 Z" fill="#F6D27A"/>
+  </g>
+  <g class="a-wave svg-box"><path d="M146 46 Q141 38 146 30 M158 46 Q153 38 158 30" fill="none" stroke="${INK}" stroke-width="2.5" stroke-linecap="round"/></g>
+  <g stroke="${INK}" stroke-width="3" stroke-linejoin="round">
+    <path d="M136 54 H168 V78 Q168 88 158 88 H146 Q136 88 136 78 Z" fill="#FFFCF6"/>
+    <path d="M168 60 Q180 60 180 69 Q180 78 168 77" fill="none"/>
+    <ellipse cx="152" cy="92" rx="26" ry="5" fill="#F2A497"/>
+    <ellipse cx="216" cy="92" rx="26" ry="6" fill="#FFFCF6"/>
+    <rect x="196" y="78" width="40" height="10" rx="5" fill="#F6D27A"/>
+    <rect x="198" y="68" width="36" height="10" rx="5" fill="#F6D27A"/>
+    <rect x="208" y="60" width="14" height="9" rx="2" fill="#FFFCF6"/>
+  </g>
+  <use href="#leaf" x="60" y="20" class="a-leaf svg-box"/>
+  <use href="#leaf" x="118" y="12" class="a-leaf l2 svg-box"/>
+  <use href="#leaf" x="300" y="18" class="a-leaf l3 svg-box"/>
+  <rect x="-4" y="100" width="328" height="14" fill="#B9DAA5" stroke="${INK}" stroke-width="3"/>
+</svg>`,
+`<svg viewBox="0 0 320 110" role="img" aria-label="插畫：鳥居、銀杏、行李箱與飛機">
+  <rect width="320" height="110" fill="#A8D3E6"/>
+  <g class="a-cloud1"><use href="#cs" x="120" y="8" fill="#FFFCF6" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/><use href="#cs" x="120" y="8" fill="#FFFCF6"/></g>
+  <g class="a-bob svg-box"><use href="#plane" transform="translate(270 30) scale(1.2)"/></g>
+  <g stroke="${INK}" stroke-width="3" stroke-linejoin="round">
+    <rect x="30" y="44" width="8" height="58" fill="#F2A497"/>
+    <rect x="76" y="44" width="8" height="58" fill="#F2A497"/>
+    <rect x="24" y="56" width="66" height="7" fill="#F2A497"/>
+    <path d="M12 42 Q57 34 102 42 L97 30 Q57 22 17 30Z" fill="#F2A497"/>
+    <rect x="133" y="74" width="6" height="28" fill="${INK}"/>
+    <path d="M114 84 Q112 50 136 26 Q160 50 158 84 Z" fill="#F6D27A"/>
+    <path d="M196 58 V46 H222 V58" fill="none" stroke-linecap="round"/>
+    <rect x="180" y="58" width="58" height="42" rx="9" fill="#F6D27A"/>
+    <path d="M196 58 V100 M222 58 V100" fill="none" stroke-width="2.5"/>
+    <rect x="250" y="76" width="30" height="24" rx="5" fill="#F2A497"/>
+    <path d="M265 76 V100 M250 88 H280" fill="none" stroke-width="2.5"/>
+  </g>
+  <use href="#leaf" x="104" y="20" class="a-leaf svg-box"/>
+  <use href="#leaf" x="160" y="14" class="a-leaf l2 svg-box"/>
+  <use href="#leaf" x="8" y="18" class="a-leaf l4 svg-box"/>
+  <rect x="-4" y="100" width="328" height="14" fill="#B9DAA5" stroke="${INK}" stroke-width="3"/>
+</svg>`
+];
+
+/* ========== 工具 ========== */
+const $ = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => [...r.querySelectorAll(s)];
+const RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+const TYPE_LABEL = {spot:'景點', eat:'美食', stay:'住宿', free:'自由'};
+const TYPE_COLOR = {fly:'y', move:'w', spot:'g', eat:'c', stay:'w', free:'p'};
+const MODE_COLOR = {'飛機':'y','Skyliner':'c','JR':'w','京王線':'g','纜車':'y','京葉線':'g','日比谷線':'c','步行':'p'};
+const CHIP_COLOR = {'DPA 迪士尼尊享卡':'y','準備':'c','樂園':'g'};
+const COLOR_VAR = {water:'var(--water)', green:'var(--green)', yellow:'var(--yellow)', coral:'var(--coral)'};
+
+/* ========== 倒數 ========== */
+(function countdown(){
+  const dep = new Date(TRIP.depart), arr = new Date(TRIP.arrive);
+  const wrap = $('#cdwrap'), label = $('#cdlabel'), msg = $('#cdmsg');
+  const pad = n => String(n).padStart(2,'0');
+  function tick(){
+    const now = new Date(), diff = dep - now;
+    if (diff > 0){
+      wrap.classList.remove('msg');
+      label.textContent = '距離出發還有';
+      const s = Math.floor(diff/1000);
+      $('#cdD').textContent = Math.floor(s/86400);
+      $('#cdH').textContent = pad(Math.floor(s%86400/3600));
+      $('#cdM').textContent = pad(Math.floor(s%3600/60));
+      $('#cdS').textContent = pad(s%60);
+    } else if (now < arr){
+      wrap.classList.add('msg');
+      label.textContent = '旅程進行中';
+      const i = todayIndex();
+      msg.textContent = i >= 0 ? `今天是第 ${i+1} 天，玩得開心！` : '玩得開心！';
+    } else {
+      wrap.classList.add('msg');
+      label.textContent = '旅程結束';
+      msg.textContent = '歡迎回家，辛苦了！';
+    }
   }
-  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  tick(); setInterval(tick, 1000);
 })();
 
-</script>
+function todayIndex(){
+  let iso;
+  try { iso = new Date().toLocaleDateString('en-CA', {timeZone:'Asia/Tokyo'}); } catch(e){ return -1; }
+  return DAYS.findIndex(d => d.iso === iso);
+}
 
-</body></html>
+/* ========== 每日行程 ========== */
+function itemHTML(it){
+  const t = TYPE_COLOR[it.type] || 'p';
+  const tags = [];
+  (it.modes||[]).forEach(m => tags.push(`<span class="tag ${MODE_COLOR[m]||'p'}">${m}</span>`));
+  if (TYPE_LABEL[it.type] && it.type !== 'free') tags.push(`<span class="tag p">${TYPE_LABEL[it.type]}</span>`);
+  (it.chips||[]).forEach(c => tags.push(`<span class="tag ${CHIP_COLOR[c]||'p'}">${c}</span>`));
+  const cls = 'it' + (it.must ? ' must' : '') + (it.type==='free' ? ' free' : '');
+  return `<li class="tli">
+    <time class="tm">${it.time||''}</time><i class="dot ${t}"></i>
+    <div class="${cls}">
+      ${it.must ? '<span class="must-b">★ 必去</span>' : ''}
+      <div class="it-t">${it.title}</div>
+      ${tags.length ? `<div>${tags.join('')}</div>` : ''}
+      ${it.note ? `<p class="it-n">${it.note}</p>` : ''}
+    </div></li>`;
+}
+
+const tabsEl = $('#tabs'), panelsEl = $('#panels');
+const WD = ['日','一','二','三','四','五','六'];
+DAYS.forEach((day, i) => {
+  const col = COLOR_VAR[day.color];
+  const tab = document.createElement('button');
+  tab.className = 'tab'; tab.type = 'button'; tab.id = 'tab'+i;
+  tab.setAttribute('role','tab'); tab.setAttribute('aria-controls','panel'+i);
+  tab.setAttribute('aria-selected','false'); tab.tabIndex = -1;
+  tab.style.setProperty('--c', col);
+  tab.innerHTML = `<small>D${i+1}</small><b>${day.d}</b><small>${day.wd}</small>`;
+  tab.addEventListener('click', () => selectDay(i, true));
+  tabsEl.appendChild(tab);
+
+  const p = document.createElement('div');
+  p.className = 'panel'; p.id = 'panel'+i; p.hidden = true;
+  p.setAttribute('role','tabpanel'); p.setAttribute('aria-labelledby','tab'+i);
+  p.innerHTML = `
+    <div class="dayhd" style="--c:${col}">
+      <div class="ill">${ILL[i]}</div>
+      <div class="dh-t">
+        <span class="dnum">第 ${i+1} 天 ・ ${day.d}（${day.wd}）</span>
+        <h3>${day.title}</h3>
+        <p>${day.sub}</p>
+      </div>
+    </div>
+    <ol class="tl">${day.items.map(itemHTML).join('')}</ol>
+    ${day.link ? `<p class="hint">參考：<a href="${day.link.href}" target="_blank" rel="noopener">${day.link.text}</a></p>` : ''}
+    <div class="pager">
+      <button class="btn" type="button" data-go="${i-1}" ${i===0?'disabled':''}>← 前一天</button>
+      <button class="btn" type="button" data-go="${i+1}" ${i===DAYS.length-1?'disabled':''}>下一天 →</button>
+    </div>`;
+  panelsEl.appendChild(p);
+});
+panelsEl.addEventListener('click', e => {
+  const b = e.target.closest('[data-go]');
+  if (!b) return;
+  selectDay(+b.dataset.go, true);
+  $('#days').scrollIntoView({behavior: RM ? 'auto' : 'smooth', block:'start'});
+});
+tabsEl.addEventListener('keydown', e => {
+  const cur = $$('.tab', tabsEl).findIndex(t => t.getAttribute('aria-selected')==='true');
+  let n = cur;
+  if (e.key==='ArrowRight') n = Math.min(cur+1, DAYS.length-1);
+  else if (e.key==='ArrowLeft') n = Math.max(cur-1, 0);
+  else return;
+  e.preventDefault(); selectDay(n, true); $('#tab'+n).focus();
+});
+function selectDay(i, animate){
+  $$('.tab', tabsEl).forEach((t, k) => {
+    const on = k === i;
+    t.setAttribute('aria-selected', on);
+    t.tabIndex = on ? 0 : -1;
+    t.classList.remove('boing');
+    if (on && animate){ void t.offsetWidth; t.classList.add('boing'); }
+  });
+  $$('.panel', panelsEl).forEach((p, k) => {
+    p.hidden = k !== i;
+    p.classList.remove('pop');
+    if (k === i && animate){ void p.offsetWidth; p.classList.add('pop'); }
+  });
+}
+{ const ti = todayIndex(); selectDay(ti >= 0 ? ti : 0, false); }
+
+/* ========== 可打勾清單 ========== */
+const KEY = 'tokyo-trip-2026-checks-v2';
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ state = {}; }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){} }
+const CHECK_SVG = '<span class="box"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg></span>';
+function ck(it){
+  return `<label class="ck"><input type="checkbox" data-id="${it.id}" ${state[it.id]?'checked':''}>${CHECK_SVG}<span class="tx">${it.text}${it.sub?`<span class="sub">${it.sub}</span>`:''}</span></label>`;
+}
+$('#todoList').innerHTML = TODO.map(ck).join('');
+$('#preList').innerHTML = PRE.map(ck).join('');
+$('#packList').innerHTML = PACK.map(g =>
+  `<div class="gh ${g.c}">${g.g}</div><div class="cl">${g.items.map(ck).join('')}</div>`).join('');
+
+function updateProgress(box){
+  const inputs = $$('input[data-id]', box);
+  const done = inputs.filter(i => i.checked).length;
+  $('.pc', box).textContent = `${done}/${inputs.length}`;
+  $('.bar i', box).style.width = (inputs.length ? done/inputs.length*100 : 0) + '%';
+}
+$$('[data-list]').forEach(box => {
+  updateProgress(box);
+  box.addEventListener('change', e => {
+    const i = e.target.closest('input[data-id]');
+    if (!i) return;
+    if (i.checked) state[i.dataset.id] = 1; else delete state[i.dataset.id];
+    save(); updateProgress(box);
+  });
+  $('.reset', box).addEventListener('click', () => {
+    if (!$$('input:checked', box).length) return;
+    $$('input[data-id]', box).forEach(i => { i.checked = false; delete state[i.dataset.id]; });
+    save(); updateProgress(box);
+  });
+});
+
+/* ========== 複製地址 ========== */
+const toast = $('#toast');
+let toastT;
+function showToast(t){
+  toast.textContent = t; toast.classList.add('show');
+  clearTimeout(toastT); toastT = setTimeout(() => toast.classList.remove('show'), 1800);
+}
+$('#copyAddr').addEventListener('click', async () => {
+  const text = HOTEL_NAME + '\n' + HOTEL_ADDR;
+  try {
+    await navigator.clipboard.writeText(text);
+    showToast('已複製地址');
+  } catch(e){
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); ta.remove();
+      showToast('已複製地址');
+    } catch(e2){ showToast('複製失敗，請手動選取'); }
+  }
+});
+
+/* ========== 選單高亮與進場 ========== */
+const links = $$('#navlinks a');
+const secs = links.map(a => document.getElementById(a.dataset.s));
+function setActive(id){
+  links.forEach(a => {
+    const on = a.dataset.s === id;
+    a.classList.toggle('on', on);
+    if (on) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');
+    if (on){
+      const box = a.parentElement;
+      box.scrollTo({left: a.offsetLeft - (box.clientWidth - a.offsetWidth)/2, behavior: RM ? 'auto' : 'smooth'});
+    }
+  });
+}
+function spy(){
+  const y = window.scrollY + 90;
+  let cur = secs[0].id;
+  secs.forEach(s => { if (s.offsetTop <= y) cur = s.id; });
+  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = secs[secs.length-1].id;
+  setActive(cur);
+}
+let ticking = false;
+addEventListener('scroll', () => {
+  if (ticking) return; ticking = true;
+  requestAnimationFrame(() => { spy(); ticking = false; });
+}, {passive:true});
+spy();
+
+const rv = $$('.rv');
+if ('IntersectionObserver' in window && !RM){
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+  }), {rootMargin:'0px 0px -8% 0px', threshold:0.05});
+  rv.forEach(el => io.observe(el));
+} else {
+  rv.forEach(el => el.classList.add('in'));
+}
+</script>
+</body>
+</html>
