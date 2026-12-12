@@ -530,7 +530,7 @@ const DAYS = [
       {type:'stay', title:'回飯店休息', note:HOTEL_NAME}
     ]},
   { iso:'2026-12-04', d:'12/4', wd:'五', color:'green', title:'高尾山一日遊・銀杏與購物',
-    sub:'上午纜車上山登頂，下午看東大銀杏，再到銀座、新宿逛街',
+    sub:'上午纜車上山登頂，下午看東大銀杏，再到銀座逛街',
     items:[
       {type:'move', title:'秋葉原 → 新宿 → 高尾山口', modes:['JR','京王線'],
        note:'京王「高尾山套票」：含新宿往返高尾山口車票，以及高尾登山電鐵（纜車或吊椅）來回票。'},
@@ -544,23 +544,21 @@ const DAYS = [
       {type:'eat', title:'咖啡 COVERT COFFEE ROASTERY'},
       {type:'spot', title:'東大銀杏並木', must:true},
       {type:'spot', title:'GINZA SIX・Uniqlo 銀座旗艦店'},
-      {type:'spot', title:'新宿 LUMINE EST'},
       {time:'21:30', type:'eat', title:'居酒屋 塚田農場', note:'北海道シントク町 ・ with 林同學'},
       {type:'stay', title:'回飯店休息', note:HOTEL_SUB}
     ],
     link:{href:'https://www.funliday.com/posts/takao-mountain/', text:'高尾山攻略（Funliday）'}
   },
   { iso:'2026-12-05', d:'12/5', wd:'六', color:'yellow', title:'東京迪士尼樂園（陸地）',
-    sub:'聖誕限定的一天，看完夜間遊行吃鴨 to 蔥，再逛唐吉訶德',
+    sub:'星際之旅開場，搶 DPA 玩三項設施，看完夜間遊行吃鴨 to 蔥',
     items:[
       {type:'free', title:'入園前先綁定 QR code', chips:['準備']},
       {type:'move', title:'飯店 → 東京迪士尼樂園', modes:['Uber']},
-      {type:'spot', title:'預約等候卡 Standby Pass', chips:['樂園']},
-      {type:'spot', title:'美女與野獸', chips:['DPA 迪士尼尊享卡']},
-      {type:'spot', title:'小熊維尼獵蜜記／怪獸電力公司'},
-      {type:'spot', title:'抽聖誕扭蛋'},
-      {time:'12:45', type:'spot', title:'Toys Wondrous Christmas! 聖誕限定遊行'},
-      {type:'spot', title:'巨雷山／幽靈公館／杯麵歡樂之旅／加勒比海盜'},
+      {type:'spot', title:'星際之旅'},
+      {type:'spot', title:'小熊維尼獵蜜記'},
+      {type:'spot', title:'美女與野獸', chips:['搶 DPA']},
+      {type:'spot', title:'怪獸電力公司', chips:['搶 DPA']},
+      {type:'spot', title:'飛濺山', chips:['搶 DPA']},
       {time:'19:00', type:'spot', must:true, title:'Electrical Parade Dreamlights 夜間燈光遊行', note:'非常推薦！'},
       {type:'eat', title:'晚餐 鴨 to 蔥', note:'鴨肉拉麵'},
       {type:'spot', title:'唐吉訶德＆藥妝'},
@@ -597,8 +595,7 @@ const TODO = [
   {id:'w1', text:'填寫日本入境 QR（Visit Japan Web）', sub:'12/3'},
   {id:'w2', text:'購買京王「高尾山套票」', sub:'12/4'},
   {id:'w3', text:'綁定迪士尼入園 QR code', sub:'12/5 前'},
-  {id:'w4', text:'預約等候卡 Standby Pass', sub:'12/5'},
-  {id:'w5', text:'購買迪士尼尊享卡 DPA：美女與野獸', sub:'12/5'},
+  {id:'w5', text:'搶迪士尼尊享卡 DPA：美女與野獸、怪獸電力公司、飛濺山', sub:'12/5'},
   {id:'w6', text:'No.4 早餐 7:45 先去排隊', sub:'12/6'},
   {id:'w7', text:'托運行李不超過 23 公斤（去程與回程）', sub:'12/3・12/7'},
   {id:'w8', text:'提早到機場辦退稅', sub:'12/7'}
@@ -730,7 +727,7 @@ const RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').m
 const TYPE_LABEL = {spot:'景點', eat:'美食', stay:'住宿', free:'自由'};
 const TYPE_COLOR = {fly:'y', move:'w', spot:'g', eat:'c', stay:'w', free:'p'};
 const MODE_COLOR = {'飛機':'y','Skyliner':'c','JR':'w','京王線':'g','纜車':'y','京葉線':'g','日比谷線':'c','丸之內線':'y','步行':'p','Uber':'c'};
-const CHIP_COLOR = {'DPA 迪士尼尊享卡':'y','準備':'c','樂園':'g'};
+const CHIP_COLOR = {'DPA 迪士尼尊享卡':'y','搶 DPA':'y','準備':'c','樂園':'g'};
 const COLOR_VAR = {water:'var(--water)', green:'var(--green)', yellow:'var(--yellow)', coral:'var(--coral)'};
 
 /* ========== 倒數 ========== */
