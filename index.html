@@ -332,7 +332,7 @@ html.js .rv.in{opacity:1;transform:none}
         <g class="a-leaf l4 svg-box"><use href="#leaf" x="318" y="14"/></g>
       </svg>
       <div class="hero-body">
-        <span class="pill">2026 冬 ・ 4 晚 5 天</span>
+        <span class="pill">2026 冬 ・ 4 晚 5 天 ・ 實際行程</span>
         <h1>東京冬日小旅行</h1>
         <p class="sub">2026.12.03（四）– 12.07（一）</p>
         <div class="cd-wrap" id="cdwrap" aria-live="polite">
@@ -516,101 +516,92 @@ const HOTEL_SUB = '1-17-4 Sotokanda, Chiyoda-ku';
 /* type: fly 航班 / move 交通 / spot 景點 / eat 美食 / stay 住宿 / free 自由
    modes: 交通方式彩色標籤；chips: 其他標籤；must: true 會標「必去」 */
 const DAYS = [
-  { iso:'2026-12-03', d:'12/3', wd:'四', color:'water', title:'出發！銀座與六本木之夜',
-    sub:'落地後逛東京車站和銀座，晚上六本木吃串燒、看點燈',
+  { iso:'2026-12-03', d:'12/3', wd:'四', color:'water', title:'抵達東京・六本木之夜',
+    sub:'落地後到銀座喝咖啡，逛東京車站，晚上六本木吃串燒、看點燈',
     items:[
       {time:'10:10', type:'fly', title:'桃園 T1 起飛', modes:['飛機'], note:'星宇航空 JX802 ・ 托運 23 公斤 ・ 要填入境 QR'},
-      {time:'14:20', type:'fly', title:'抵達東京成田 T2', modes:['飛機'], note:'入境前先準備好入境 QR'},
+      {time:'14:20', type:'fly', title:'抵達東京成田 T2', modes:['飛機']},
       {type:'move', title:'成田機場 → 日暮里 → 秋葉原', modes:['Skyliner','JR'],
        note:'在成田機場搭京成 Skyliner 到「日暮里站」，同站轉乘 JR 山手線，直達「秋葉原站」。'},
-      {type:'stay', title:'飯店放行李', note:HOTEL_NAME},
-      {type:'spot', title:'GINZA SIX・Uniqlo 銀座旗艦店'},
-      {type:'eat', title:'咖啡 X coffee GINZA', note:'出門前先確認營業時間。'},
-      {type:'move', title:'銀座 → 有樂町 → 丸之內仲通', modes:['步行'], note:'天黑後沿著點燈的丸之內仲通往北散步。'},
-      {type:'spot', title:'東京車站夜景與丸之內點燈', must:true, note:'丸之內仲通 12 月點燈到 24:00；行幸通 11/27～12/25 點燈 16:00～24:00，還有聖誕樹和市集。'},
-      {type:'move', title:'東京站 → 六本木', modes:['丸之內線','日比谷線'], note:'在霞ヶ関轉日比谷線，19:15 左右出發比較從容。'},
+      {type:'eat', title:'咖啡 X coffee GINZA'},
+      {type:'spot', title:'東京車站'},
       {time:'19:45', type:'eat', title:'晚餐 Joumon 六本木店', note:'博多串燒 ・ with 蔡'},
-      {type:'spot', title:'六本木之丘點燈', note:'17:00～22:00，飯後散步過去。'},
-      {type:'stay', title:'回飯店休息', note:HOTEL_SUB}
+      {type:'spot', title:'六本木之丘點燈', note:'17:00～22:00'},
+      {type:'stay', title:'回飯店休息', note:HOTEL_NAME}
     ]},
-  { iso:'2026-12-04', d:'12/4', wd:'五', color:'green', title:'高尾山一日遊＋新宿',
-    sub:'上午纜車上山登頂，下午回新宿喝咖啡、逛街',
+  { iso:'2026-12-04', d:'12/4', wd:'五', color:'green', title:'高尾山一日遊・銀杏與購物',
+    sub:'上午纜車上山登頂，下午看東大銀杏，再到銀座、新宿逛街',
     items:[
       {type:'move', title:'秋葉原 → 新宿 → 高尾山口', modes:['JR','京王線'],
-       note:'買京王「高尾山套票」：含新宿往返高尾山口車票，以及高尾登山電鐵（纜車或吊椅）來回票。'},
+       note:'京王「高尾山套票」：含新宿往返高尾山口車票，以及高尾登山電鐵（纜車或吊椅）來回票。'},
       {type:'move', title:'清瀧站搭纜車上山', modes:['纜車']},
       {type:'spot', title:'霞台展望台'},
       {type:'spot', title:'1 號路線：章魚杉、藥王院'},
-      {type:'spot', title:'高尾山山頂', must:true, note:'1 號路線的終點，記得拍照留念。'},
+      {type:'spot', title:'高尾山山頂', must:true},
       {type:'move', title:'搭纜車下山', modes:['纜車']},
       {type:'spot', title:'高尾山商店街', note:'天狗燒、烤糰子。'},
-      {type:'eat', title:'午餐 高橋家', note:'蕎麥麵 ・ 中午很多人排隊，避開 12:00～13:00 比較好。'},
-      {type:'move', title:'高尾山口 → 新宿', modes:['京王線']},
-      {type:'eat', title:'咖啡 COVERT COFFEE ROASTERY', note:'藏在新宿地下的小咖啡店。'},
-      {type:'eat', title:'下午茶 Pomme d\'Amour Tokyo', note:'新宿 5 丁目。'},
-      {type:'spot', title:'新宿購物', note:'LUMINE EST、伊勢丹 Men\'s 館、Alpen 新宿旗艦店。'},
+      {type:'eat', title:'午餐 高橋家', note:'蕎麥麵'},
+      {type:'eat', title:'咖啡 COVERT COFFEE ROASTERY'},
+      {type:'spot', title:'東大銀杏並木', must:true},
+      {type:'spot', title:'GINZA SIX・Uniqlo 銀座旗艦店'},
+      {type:'spot', title:'新宿 LUMINE EST'},
       {time:'21:30', type:'eat', title:'居酒屋 塚田農場', note:'北海道シントク町 ・ with 林同學'},
       {type:'stay', title:'回飯店休息', note:HOTEL_SUB}
     ],
     link:{href:'https://www.funliday.com/posts/takao-mountain/', text:'高尾山攻略（Funliday）'}
   },
   { iso:'2026-12-05', d:'12/5', wd:'六', color:'yellow', title:'東京迪士尼樂園（陸地）',
-    sub:'聖誕限定的一天，看完夜間遊行再去吃鴨 to 蔥',
+    sub:'聖誕限定的一天，看完夜間遊行吃鴨 to 蔥，再逛唐吉訶德',
     items:[
       {type:'free', title:'入園前先綁定 QR code', chips:['準備']},
-      {type:'move', title:'秋葉原 → 東京站 → 舞濱站', modes:['JR','京葉線']},
+      {type:'move', title:'飯店 → 東京迪士尼樂園', modes:['Uber']},
       {type:'spot', title:'預約等候卡 Standby Pass', chips:['樂園']},
       {type:'spot', title:'美女與野獸', chips:['DPA 迪士尼尊享卡']},
       {type:'spot', title:'小熊維尼獵蜜記／怪獸電力公司'},
       {type:'spot', title:'抽聖誕扭蛋'},
-      {time:'12:45', type:'spot', title:'Toys Wondrous Christmas! 聖誕限定遊行', note:'時間以當天 App 為準。'},
+      {time:'12:45', type:'spot', title:'Toys Wondrous Christmas! 聖誕限定遊行'},
       {type:'spot', title:'巨雷山／幽靈公館／杯麵歡樂之旅／加勒比海盜'},
-      {time:'19:00', type:'spot', must:true, title:'Electrical Parade Dreamlights 夜間燈光遊行', note:'非常推薦！時間以當天 App 為準。'},
-      {type:'move', title:'舞濱站 → 東京站 → 御徒町站', modes:['京葉線','JR']},
-      {type:'eat', title:'晚餐 鴨 to 蔥', note:'御徒町站走路 3 分鐘，營業到 22:30，湯頭賣完就提早收，晚到要有備案。'},
-      {type:'stay', title:'回飯店休息', note:'御徒町到秋葉原只要一站。'}
+      {time:'19:00', type:'spot', must:true, title:'Electrical Parade Dreamlights 夜間燈光遊行', note:'非常推薦！'},
+      {type:'eat', title:'晚餐 鴨 to 蔥', note:'鴨肉拉麵'},
+      {type:'spot', title:'唐吉訶德＆藥妝'},
+      {type:'stay', title:'回飯店休息', note:HOTEL_SUB}
     ]},
   { iso:'2026-12-06', d:'12/6', wd:'日', color:'coral', title:'No.4 早餐與渋谷原宿',
-    sub:'一早排早餐，接著代代木公園、渋谷、原宿、表參道',
+    sub:'一早排早餐，接著新宿、渋谷、原宿、表參道，晚餐吃牛舌',
     items:[
-      {time:'07:45', type:'eat', title:'早餐 No.4', note:'8 點開門，7:45 先去排隊，門口用機器抽號碼牌。'},
-      {type:'eat', title:'咖啡 Coffee Supreme Tokyo', note:'代代木公園站附近。'},
-      {type:'spot', title:'代々木公園'},
-      {type:'eat', title:'午餐 EDW yellow Shibuya', note:'週日 11:30 開門，不能訂位。'},
+      {time:'07:45', type:'eat', title:'早餐 No.4', note:'8 點開門，7:45 先去排隊。'},
+      {type:'spot', title:'新宿 LUMINE EST'},
+      {type:'eat', title:'下午餐 EDW yellow Shibuya'},
       {type:'spot', title:'SHIBUYA109'},
       {type:'spot', title:'渋谷'},
       {type:'spot', title:'原宿'},
-      {type:'spot', title:'表參道', note:'有空可順路去神宮外苑銀杏並木，從表參道搭銀座線一站。'},
-      {type:'eat', title:'晚餐 麵散'},
+      {type:'spot', title:'表參道'},
+      {type:'eat', title:'晚餐 仙臺たんや利久＆Brasserie', note:'仙台牛舌'},
       {type:'stay', title:'回飯店休息', note:HOTEL_SUB}
     ]},
-  { iso:'2026-12-07', d:'12/7', wd:'一', color:'water', title:'東大銀杏與日本橋・回家',
-    sub:'早上賞銀杏，中午吃壽喜燒，喝完咖啡出發去成田',
+  { iso:'2026-12-07', d:'12/7', wd:'一', color:'water', title:'日本橋與銀座・回家',
+    sub:'拜小網神社、逛證交所，中午壽喜燒，喝完咖啡出發去成田',
     items:[
-      {type:'free', title:'退房，行李寄放飯店', chips:['準備'], note:'證交所不能帶行李箱進去。'},
-      {type:'spot', title:'東大銀杏並木', must:true, note:'平日早上人少、光線好，最好拍。'},
-      {type:'spot', title:'小網神社', note:'離證交所走路幾分鐘。'},
-      {type:'spot', title:'東京證交所（東證 Arrows）', note:'平日 9:00～16:30，最後入館 16:00。'},
-      {time:'12:30', type:'eat', title:'午餐 山笑 壽喜燒', note:'中午人多，記得先訂位。'},
-      {type:'eat', title:'咖啡 Glitch Coffee GINZA', note:'東銀座站旁，營業到 18:00。'},
-      {type:'move', title:'東銀座 → 秋葉原拿行李', modes:['日比谷線'], note:'日比谷線直達，不用轉車。'},
-      {time:'16:30', type:'move', title:'出發前往成田', modes:['JR','Skyliner'], note:'秋葉原 → 日暮里轉 Skyliner。到機場先做退稅的海關確認，再去托運行李。'},
-      {time:'20:10', type:'fly', title:'東京成田 T2 起飛', modes:['飛機'], note:'星宇航空 JX805 ・ 托運 23 公斤'},
+      {type:'eat', title:'早餐 Tully\'s Coffee'},
+      {type:'spot', title:'小網神社'},
+      {type:'spot', title:'東京證交所（東證 Arrows）', note:'平日才開放，不能帶行李箱進去。'},
+      {time:'12:30', type:'eat', title:'午餐 山笑 壽喜燒'},
+      {type:'eat', title:'咖啡 Glitch Coffee GINZA'},
+      {time:'16:30', type:'move', title:'出發前往成田', modes:['Skyliner']},
+      {time:'20:10', type:'fly', title:'東京成田 T2 起飛', modes:['飛機'], note:'星宇航空 JX805 ・ 托運 23 公斤 ・ 提早去機場退稅'},
       {time:'23:20', type:'fly', title:'抵達桃園 T1', modes:['飛機'], note:'旅途結束，歡迎回家。'}
     ]}
 ];
 
 const TODO = [
-  {id:'u1', text:'填寫日本入境 QR（Visit Japan Web）', sub:'12/3'},
-  {id:'u2', text:'購買京王「高尾山套票」', sub:'12/4'},
-  {id:'u3', text:'綁定迪士尼入園 QR code', sub:'12/5 前'},
-  {id:'u4', text:'預約等候卡 Standby Pass', sub:'12/5'},
-  {id:'u5', text:'購買迪士尼尊享卡 DPA：美女與野獸', sub:'12/5'},
-  {id:'u6', text:'No.4 早餐 7:45 先去排隊', sub:'12/6'},
-  {id:'u7', text:'山笑壽喜燒先訂位', sub:'12/7'},
-  {id:'u8', text:'退房後行李寄放飯店（證交所不能帶行李箱）', sub:'12/7'},
-  {id:'u9', text:'提早到機場辦退稅：先海關確認，再托運', sub:'12/7'},
-  {id:'u10', text:'托運行李不超過 23 公斤（去程與回程）', sub:'12/3・12/7'}
+  {id:'w1', text:'填寫日本入境 QR（Visit Japan Web）', sub:'12/3'},
+  {id:'w2', text:'購買京王「高尾山套票」', sub:'12/4'},
+  {id:'w3', text:'綁定迪士尼入園 QR code', sub:'12/5 前'},
+  {id:'w4', text:'預約等候卡 Standby Pass', sub:'12/5'},
+  {id:'w5', text:'購買迪士尼尊享卡 DPA：美女與野獸', sub:'12/5'},
+  {id:'w6', text:'No.4 早餐 7:45 先去排隊', sub:'12/6'},
+  {id:'w7', text:'托運行李不超過 23 公斤（去程與回程）', sub:'12/3・12/7'},
+  {id:'w8', text:'提早到機場辦退稅', sub:'12/7'}
 ];
 
 const PRE = [
@@ -678,33 +669,36 @@ const ILL = [
   <circle cx="156" cy="84" r="3" fill="#F2A497"/><circle cx="166" cy="92" r="3" fill="#A8D3E6"/>
   <rect x="-4" y="100" width="328" height="14" fill="#B9DAA5" stroke="${INK}" stroke-width="3"/>
 </svg>`,
-`<svg viewBox="0 0 320 110" role="img" aria-label="插畫：銀杏樹、咖啡杯與鬆餅">
+`<svg viewBox="0 0 320 110" role="img" aria-label="插畫：渋谷街景、購物袋與咖啡">
   <rect width="320" height="110" fill="#A8D3E6"/>
-  <circle cx="290" cy="26" r="14" fill="#F6D27A" stroke="${INK}" stroke-width="3" class="a-sun svg-box"/>
-  <g class="a-cloud1"><use href="#cs" x="170" y="8" fill="#FFFCF6" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/><use href="#cs" x="170" y="8" fill="#FFFCF6"/></g>
+  <circle cx="290" cy="24" r="13" fill="#F6D27A" stroke="${INK}" stroke-width="3" class="a-sun svg-box"/>
+  <g class="a-cloud1"><use href="#cs" x="140" y="6" fill="#FFFCF6" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/><use href="#cs" x="140" y="6" fill="#FFFCF6"/></g>
   <g stroke="${INK}" stroke-width="3" stroke-linejoin="round">
-    <rect x="35" y="72" width="6" height="30" fill="${INK}"/>
-    <path d="M14 82 Q12 44 38 18 Q64 44 62 82 Z" fill="#F6D27A"/>
-    <rect x="89" y="76" width="6" height="26" fill="${INK}"/>
-    <path d="M72 86 Q70 54 92 32 Q114 54 112 86 Z" fill="#F6D27A"/>
-    <rect x="273" y="74" width="6" height="28" fill="${INK}"/>
-    <path d="M254 84 Q252 50 276 26 Q300 50 298 84 Z" fill="#F6D27A"/>
+    <rect x="14" y="40" width="42" height="62" fill="#F2A497"/>
+    <rect x="60" y="56" width="34" height="46" fill="#F6D27A"/>
+    <rect x="250" y="48" width="56" height="54" fill="#B9DAA5"/>
+    <rect x="24" y="30" width="22" height="10" rx="2" fill="#FFFCF6"/>
   </g>
-  <g class="a-wave svg-box"><path d="M146 46 Q141 38 146 30 M158 46 Q153 38 158 30" fill="none" stroke="${INK}" stroke-width="2.5" stroke-linecap="round"/></g>
+  <g fill="#FFFCF6" stroke="${INK}" stroke-width="2.2">
+    <rect class="a-win" x="22" y="50" width="10" height="9" rx="2"/><rect x="38" y="50" width="10" height="9" rx="2"/>
+    <rect x="22" y="68" width="10" height="9" rx="2"/><rect class="a-win w2" x="38" y="68" width="10" height="9" rx="2"/>
+    <rect x="68" y="66" width="8" height="8" rx="2"/><rect class="a-win w3" x="80" y="66" width="8" height="8" rx="2"/>
+    <rect x="260" y="58" width="10" height="9" rx="2"/><rect class="a-win" x="286" y="58" width="10" height="9" rx="2"/>
+    <rect x="260" y="76" width="10" height="9" rx="2"/><rect x="286" y="76" width="10" height="9" rx="2"/>
+  </g>
+  <g class="a-wave svg-box"><path d="M136 50 Q131 42 136 34 M148 50 Q143 42 148 34" fill="none" stroke="${INK}" stroke-width="2.5" stroke-linecap="round"/></g>
   <g stroke="${INK}" stroke-width="3" stroke-linejoin="round">
-    <path d="M136 54 H168 V78 Q168 88 158 88 H146 Q136 88 136 78 Z" fill="#FFFCF6"/>
-    <path d="M168 60 Q180 60 180 69 Q180 78 168 77" fill="none"/>
-    <ellipse cx="152" cy="92" rx="26" ry="5" fill="#F2A497"/>
-    <ellipse cx="216" cy="92" rx="26" ry="6" fill="#FFFCF6"/>
-    <rect x="196" y="78" width="40" height="10" rx="5" fill="#F6D27A"/>
-    <rect x="198" y="68" width="36" height="10" rx="5" fill="#F6D27A"/>
-    <rect x="208" y="60" width="14" height="9" rx="2" fill="#FFFCF6"/>
+    <path d="M126 58 H158 V82 Q158 92 148 92 H136 Q126 92 126 82 Z" fill="#FFFCF6"/>
+    <path d="M158 64 Q170 64 170 73 Q170 82 158 81" fill="none"/>
+    <path d="M190 60 H226 L230 100 H186 Z" fill="#F2A497"/>
+    <path d="M200 60 Q200 48 208 48 Q216 48 216 60" fill="none"/>
+    <path d="M214 72 H240 L243 100 H211 Z" fill="#F6D27A"/>
+    <path d="M221 72 Q221 63 227 63 Q233 63 233 72" fill="none"/>
   </g>
-  <use href="#leaf" x="60" y="20" class="a-leaf svg-box"/>
-  <use href="#leaf" x="118" y="12" class="a-leaf l2 svg-box"/>
-  <use href="#leaf" x="300" y="18" class="a-leaf l3 svg-box"/>
-  <rect x="-4" y="100" width="328" height="14" fill="#B9DAA5" stroke="${INK}" stroke-width="3"/>
+  <rect x="-4" y="100" width="328" height="14" fill="#FFFCF6" stroke="${INK}" stroke-width="3"/>
+  <path d="M100 104 H120 M130 104 H150 M160 104 H180" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>
 </svg>`,
+
 `<svg viewBox="0 0 320 110" role="img" aria-label="插畫：鳥居、銀杏、行李箱與飛機">
   <rect width="320" height="110" fill="#A8D3E6"/>
   <g class="a-cloud1"><use href="#cs" x="120" y="8" fill="#FFFCF6" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/><use href="#cs" x="120" y="8" fill="#FFFCF6"/></g>
@@ -735,7 +729,7 @@ const $$ = (s, r=document) => [...r.querySelectorAll(s)];
 const RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 const TYPE_LABEL = {spot:'景點', eat:'美食', stay:'住宿', free:'自由'};
 const TYPE_COLOR = {fly:'y', move:'w', spot:'g', eat:'c', stay:'w', free:'p'};
-const MODE_COLOR = {'飛機':'y','Skyliner':'c','JR':'w','京王線':'g','纜車':'y','京葉線':'g','日比谷線':'c','步行':'p'};
+const MODE_COLOR = {'飛機':'y','Skyliner':'c','JR':'w','京王線':'g','纜車':'y','京葉線':'g','日比谷線':'c','丸之內線':'y','步行':'p','Uber':'c'};
 const CHIP_COLOR = {'DPA 迪士尼尊享卡':'y','準備':'c','樂園':'g'};
 const COLOR_VAR = {water:'var(--water)', green:'var(--green)', yellow:'var(--yellow)', coral:'var(--coral)'};
 
@@ -762,7 +756,7 @@ const COLOR_VAR = {water:'var(--water)', green:'var(--green)', yellow:'var(--yel
     } else {
       wrap.classList.add('msg');
       label.textContent = '旅程結束';
-      msg.textContent = '歡迎回家，辛苦了！';
+      msg.textContent = '旅程圓滿結束，下面是實際走過的行程。';
     }
   }
   tick(); setInterval(tick, 1000);
@@ -856,7 +850,7 @@ function selectDay(i, animate){
 { const ti = todayIndex(); selectDay(ti >= 0 ? ti : 0, false); }
 
 /* ========== 可打勾清單 ========== */
-const KEY = 'tokyo-trip-2026-checks-v2';
+const KEY = 'tokyo-trip-2026-checks-v3';
 let state = {};
 try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ state = {}; }
 function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){} }
